@@ -9,3 +9,4 @@ modloader/mods/zh-CN/README.md text eol=lf
 modloader/README.md text eol=lf
 *.dll binary
 *.zip binary
+icudt_godot.dat binary

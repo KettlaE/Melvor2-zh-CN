@@ -57,6 +57,7 @@ var _latin_re := RegEx.new()
 var _word_re := RegEx.new()
 var _run_re := RegEx.new()
 var _tag_re := RegEx.new()
+var _space_re := RegEx.new()
 var _cjk_re := RegEx.new()
 var _ph_re := RegEx.new()
 var _log: FileAccess
@@ -73,8 +74,9 @@ func _ready() -> void:
 	_word_re.compile("[A-Za-z]{3,}")
 	_run_re.compile("[A-Za-z][A-Za-z']*(?: [A-Za-z][A-Za-z']*)*")
 	_tag_re.compile("\\[img[^\\]]*\\][^\\[]*\\[/img\\]|\\[[^\\]]*\\]")
+	_space_re.compile("\\s{2,}")
 	_cjk_re.compile("[\\x{4e00}-\\x{9fff}]")
-	_ph_re.compile("\\{[^{}]+\\}")
+	_ph_re.compile("\\{[^{}]+\\}|\\[Player Name\\]|\\[Companion Name\\]")
 	_load_templates()
 	if LOG_UNTRANSLATED:
 		_log = FileAccess.open(LOG_PATH, FileAccess.WRITE)
@@ -234,12 +236,20 @@ func _check(id: int) -> bool:
 	if not built and not n.is_visible_in_tree():
 		return true
 	var t := s
-	if built and _rich.has(s.strip_edges()):
-		# 商店说明等：解析后的文字没有标签，对不上翻译文件，改用去掉标签的原文比对，译文保留标签
+	var plain := _plain_key(s)
+	# 精通公会奖励说明等：游戏写入带图标的英文。解析后可能多出空格，对不上翻译文件。
+	# 先用去掉标签并合并空格的纯文本去查，命中则换上仍带图标的中文。
+	if _rich.has(plain):
+		t = _rich[plain]
+	elif _rich.has(s.strip_edges()):
 		t = _rich[s.strip_edges()]
+	elif n is RichTextLabel and n.text != "" and "[" in n.text and _tr(n.text) != n.text:
+		t = _tr(n.text)
 	# 其他拼出来的富文本只能整段重写，会失去原本的图标和颜色，所以只处理不含中文的短句
 	elif not built or (s.length() < 100 and not _cjk_re.search(s)):
 		t = _convert(s)
+		if t == s and plain != s and _tr(plain) != plain:
+			t = _tr(plain)
 	if DEBUG and _dbg and not _dbg_seen.has(s) and _latin_re.search(s):
 		_dbg_seen[s] = true
 		_dbg.store_line("%s|%s|%s|%s => %s" % [n.get_class(), n.can_auto_translate(), built, s.c_escape(), t.c_escape()])
@@ -363,6 +373,14 @@ func _match_template(s: String) -> String:
 
 
 # 只替换 BBCode 标签以外的部分，避免动到图片路径
+
+func _plain_key(s: String) -> String:
+	var t := s
+	if "[" in t:
+		t = _tag_re.sub(t, "", true)
+	return _space_re.sub(t, " ", true).strip_edges()
+
+
 func _replace_runs(s: String) -> String:
 	var out := ""
 	var pos := 0
@@ -431,7 +449,10 @@ func _add_template(e: Dictionary) -> void:
 		return
 	_build_template(e.msgid, e.msgstr)
 	if "[" in e.msgid and not "{" in e.msgid:
-		_rich[_tag_re.sub(e.msgid, "", true).strip_edges()] = e.msgstr
+		_rich[_plain_key(e.msgid)] = e.msgstr
+		var raw_msgid := _tag_re.sub(e.msgid, "", true).strip_edges()
+		if raw_msgid != "":
+			_rich[raw_msgid] = e.msgstr
 	if e.has("msgid_plural"):
 		var pdst: String = e.get("msgstr1", "")
 		if pdst == "":
@@ -439,11 +460,17 @@ func _add_template(e: Dictionary) -> void:
 		if pdst != "":
 			_build_template(e.msgid_plural, pdst)
 			if "[" in e.msgid_plural and not "{" in e.msgid_plural:
-				_rich[_tag_re.sub(e.msgid_plural, "", true).strip_edges()] = pdst
+				_rich[_plain_key(e.msgid_plural)] = pdst
+				var raw_plural := _tag_re.sub(e.msgid_plural, "", true).strip_edges()
+				if raw_plural != "":
+					_rich[raw_plural] = pdst
 
 
 func _build_template(src: String, dst: String) -> void:
-	if src.length() > 150 or not "{" in src:
+	# 任务概要等会先把 [Player Name] / [Companion Name] 换成角色名再写入界面，
+	# 这些句子通常超过 150 字，也没有 {0}，旧逻辑不会做成样板，概要就会一直停在英文。
+	var has_named := "[Player Name]" in src or "[Companion Name]" in src
+	if not has_named and (src.length() > 150 or not "{" in src):
 		return
 	var pattern := "^"
 	var tokens := []

@@ -17,20 +17,23 @@
 
 切换安装方式前，请先**完全退出游戏**（任务栏里也不要留着），并按下面对应章节卸掉旧的那一套，再安装新的。
 
+两套压缩包都在解压根目录附带 `icudt_godot.dat`。该文件来自官方 Godot 4.7.2-stable 源码中的 `thirdparty/icu4c/icudt_godot.dat`（https://github.com/godotengine/godot/blob/4.7.2-stable/thirdparty/icu4c/icudt_godot.dat），采用 Unicode License。把它放到 `Melvor2.exe` 旁边后，中文长文本可以正常换行；缺少此文件时，Godot 只会在空格处分行，中文会被截断。这不是译文改动。
+
 ## 解压覆盖层（不需要 Mod Loader）
 
-把 `override.cfg` 和 `mod` 文件夹直接放到 `Melvor2.exe` 旁边即可，不需要安装 Melvor Mod Loader。
+把 `override.cfg`、`mod` 文件夹和 `icudt_godot.dat` 直接放到 `Melvor2.exe` 旁边即可，不需要安装 Melvor Mod Loader。
 
 ### 安装
 
 1. **完全退出游戏**（任务栏里也不要留着）。
 2. 若当前的 `Melvor2.exe` 还是旧的「改写 exe」中文版，请先还原官方 exe，再解压本包。可用 Steam 的「验证游戏文件完整性」，或把以前留下的官方备份拷回 `Melvor2.exe`。不要把覆盖层解压到改写版 exe 上。
 3. 若你正在使用 Melvor Mod Loader 版汉化，请先删除游戏目录里的 `mods\zh-CN` 文件夹；如果不再使用 Loader，再按 Loader 的说明把它一并卸掉（包括它的 `override.cfg`）。不要让两份 `override.cfg` 叠在一起。
-4. 把压缩包里的 `override.cfg` 和 `mod` 文件夹**直接解压到 `Melvor2.exe` 所在的游戏目录**（不要多解压出一层子文件夹）。放好后长这样：
+4. 把压缩包里的 `override.cfg`、`mod` 文件夹和 `icudt_godot.dat` **直接解压到 `Melvor2.exe` 所在的游戏目录**（不要多解压出一层子文件夹）。放好后长这样：
 
    ```
    Melvor2.exe
    override.cfg
+   icudt_godot.dat
    mod\
        zh_CN.po
        zh_CN_patch.gd
@@ -43,7 +46,7 @@
 
 ### 卸载
 
-删除游戏目录里的 `override.cfg` 和 `mod` 文件夹即可，不会删除或改动官方 `Melvor2.exe`。然后自行重开游戏即可。
+删除游戏目录里的 `override.cfg`、`mod` 文件夹和 `icudt_godot.dat` 即可，不会删除或改动官方 `Melvor2.exe`。然后自行重开游戏即可。
 
 ## Melvor Mod Loader 版
 
@@ -54,16 +57,17 @@
 ### 安装
 
 1. **完全退出游戏**（任务栏里也不要留着）。
-2. **若你现在用的是解压覆盖层汉化**（游戏目录里已有覆盖层的 `override.cfg` 和 `mod` 文件夹）：先删除这两个东西。这只是覆盖层本身，不会改动 `Melvor2.exe` 或存档。
+2. **若你现在用的是解压覆盖层汉化**（游戏目录里已有覆盖层的 `override.cfg`、`mod` 文件夹和 `icudt_godot.dat`）：先删除这些文件。这只是覆盖层本身，不会改动 `Melvor2.exe` 或存档。
 3. **先安装 Melvor Mod Loader 0.2.0 或更新版本**（建议 0.3.0）：把 Loader 的压缩包解压到 `Melvor2.exe` 旁边，使 Loader 自己的 `override.cfg` 和 `data_MelvorModLoader_windows_x86_64` 就位。
    - 下载：https://www.nexusmods.com/melvoridle2/mods/2
    - 说明：https://falorfrozen-cmd.github.io/MelvorModLoader/
    - 源码：https://github.com/falorfrozen-cmd/MelvorModLoader
-4. 把本包解压到 `Melvor2.exe` 所在的游戏目录，使 `mods\zh-CN\` 出现在游戏目录下（不要多解压出一层子文件夹）。**不要改动、不要替换 Loader 的 `override.cfg`。** 放好后长这样：
+4. 把本包解压到 `Melvor2.exe` 所在的游戏目录，使 `mods\zh-CN\` 和 `icudt_godot.dat` 出现在游戏目录下（不要多解压出一层子文件夹）。**不要改动、不要替换 Loader 的 `override.cfg`。** 放好后长这样：
 
    ```
    Melvor2.exe
    override.cfg                          （来自 Melvor Mod Loader，不要换成覆盖层那份）
+   icudt_godot.dat
    data_MelvorModLoader_windows_x86_64\  （来自 Melvor Mod Loader）
    mods\
        zh-CN\
@@ -74,14 +78,14 @@
    data_GamesByMalcs.Melvor2_windows_x86_64\
    ```
 
-   Windows 上 `mods` 和 `Mods` 是同一个文件夹。若你已有其它 Mod Loader 模组，把 `zh-CN` 文件夹放进现有的 `mods`（或 `Mods`）即可。
+   Windows 上 `mods` 和 `Mods` 是同一个文件夹。若你已有其它 Mod Loader 模组，把 `zh-CN` 文件夹放进现有的 `mods`（或 `Mods`）即可。`icudt_godot.dat` 仍须放在 `Melvor2.exe` 旁边，不要只放到 `mods\zh-CN\` 里。
 5. 从 Steam 启动游戏，在**设置 → 语言**选择「简体中文」。成功时，游戏目录里的 `MelvorModLoader.log` 会有一行：`Mod loaded: ZhCNLocalization`。
 
 如果设置里没有「简体中文」，或语言按钮不见了：请确认 Loader 已正常启动、本包在 `mods\zh-CN\` 下，然后完全退出后再开一次。不要同时留下覆盖层的 `override.cfg`。
 
 ### 卸载
 
-删除游戏目录里的 `mods\zh-CN` 文件夹，再在游戏里把语言改回 English。**不要删除 Loader 的 `override.cfg`**，除非你也要卸掉 Melvor Mod Loader。卸 Loader 时，按官方说明删除它的 `override.cfg` 和 `data_MelvorModLoader_windows_x86_64`。
+删除游戏目录里的 `mods\zh-CN` 文件夹和 `icudt_godot.dat`，再在游戏里把语言改回 English。**不要删除 Loader 的 `override.cfg`**，除非你也要卸掉 Melvor Mod Loader。卸 Loader 时，按官方说明删除它的 `override.cfg` 和 `data_MelvorModLoader_windows_x86_64`。
 
 若要改回解压覆盖层汉化：先卸掉本包，再按上一节安装覆盖层。不要让两份 `override.cfg` 叠在一起。
 
