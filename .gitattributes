@@ -7,6 +7,8 @@ modloader/mods/zh-CN/zh_CN_patch.gd text eol=lf
 modloader/mods/zh-CN/mod.json text eol=lf
 modloader/mods/zh-CN/README.md text eol=lf
 modloader/README.md text eol=lf
+overlay/mod/item_icons.json text eol=lf
+modloader/mods/zh-CN/item_icons.json text eol=lf
 *.dll binary
 *.zip binary
 icudt_godot.dat binary

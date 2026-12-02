@@ -6,7 +6,7 @@
 
 > ⚠️ 本翻译为**非官方**玩家作品，与 Games By Malcs 无关。游戏文字版权属于原开发者，请勿用于商业用途。
 
-- 适用游戏版本：Melvor Idle 2 `v0.11.7-alpha`（Windows）
+- 适用游戏版本：Melvor Idle 2 `v0.11.8-alpha`（Windows）
 - 需要：Melvor Mod Loader **0.2.0 或更新**（按 0.3.0 的公开说明与 API 制作）
 - 翻译条目：14199 条（沿用我们现有的简体译文与用词约定）
 - 本包**不会修改** `Melvor2.exe` 或存档
@@ -37,6 +37,7 @@ Mod Loader 的接入方式参考了 [CyPh3R 的 Localization Pack（Mod Loader �
            ZhCNLocalization.dll
            zh_CN.po
            zh_CN_patch.gd
+           item_icons.json
            mod.json
    data_GamesByMalcs.Melvor2_windows_x86_64\
    ```
