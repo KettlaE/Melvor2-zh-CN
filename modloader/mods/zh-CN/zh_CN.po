@@ -17052,32 +17052,32 @@ msgstr[1] "金枪鱼三明治"
 msgctxt "PluralName"
 msgid "Banana Pancake"
 msgid_plural "Banana Pancakes"
-msgstr[0] "香蕉煎饼"
-msgstr[1] "香蕉煎饼"
+msgstr[0] "香蕉松饼"
+msgstr[1] "香蕉松饼"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Apple Pancake"
 msgid_plural "Apple Pancakes"
-msgstr[0] "苹果煎饼"
-msgstr[1] "苹果煎饼"
+msgstr[0] "苹果松饼"
+msgstr[1] "苹果松饼"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Cherry Pancake"
 msgid_plural "Cherry Pancakes"
-msgstr[0] "樱桃煎饼"
-msgstr[1] "樱桃煎饼"
+msgstr[0] "樱桃松饼"
+msgstr[1] "樱桃松饼"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Mango Pancake"
 msgid_plural "Mango Pancakes"
-msgstr[0] "芒果煎饼"
-msgstr[1] "芒果煎饼"
+msgstr[0] "芒果松饼"
+msgstr[1] "芒果松饼"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32933,22 +32933,22 @@ msgstr "金枪鱼三明治"
 #. TRANSLATORS: CookingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Banana Pancake"
-msgstr "香蕉煎饼"
+msgstr "香蕉松饼"
 
 #. TRANSLATORS: CookingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Apple Pancake"
-msgstr "苹果煎饼"
+msgstr "苹果松饼"
 
 #. TRANSLATORS: CookingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Cherry Pancake"
-msgstr "樱桃煎饼"
+msgstr "樱桃松饼"
 
 #. TRANSLATORS: CookingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Mango Pancake"
-msgstr "芒果煎饼"
+msgstr "芒果松饼"
 
 #. TRANSLATORS: CookingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -77623,22 +77623,22 @@ msgstr "金枪鱼三明治"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Banana Pancakes"
-msgstr "香蕉煎饼"
+msgstr "香蕉松饼"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Apple Pancakes"
-msgstr "苹果煎饼"
+msgstr "苹果松饼"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Cherry Pancakes"
-msgstr "樱桃煎饼"
+msgstr "樱桃松饼"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Mango Pancakes"
-msgstr "芒果煎饼"
+msgstr "芒果松饼"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json

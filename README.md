@@ -1,6 +1,6 @@
 # Melvor Idle 2 简体中文翻译（非官方）
 
-这是 Steam 抢先体验版 **Melvor Idle 2: A RuneScape Adventure** 的玩家自制简体中文翻译，适用游戏版本 **v0.11.7-alpha**（Windows）。
+这是 Steam 抢先体验版 **Melvor Idle 2: A RuneScape Adventure** 的玩家自制简体中文翻译，适用游戏版本 **v0.11.8-alpha**（Windows）。
 
 > ⚠️ 本翻译为**非官方**玩家作品，与 Games By Malcs 无关。游戏文字版权属于原开发者，请勿用于商业用途。本包不会修改 `Melvor2.exe` 或游戏存档。
 
@@ -12,8 +12,8 @@
 
 | 版本 | 适合谁 | 压缩包 |
 | --- | --- | --- |
-| 解压覆盖层（不需要 Mod Loader） | 只想装中文、不使用其它模组 | `Melvor2_zh-CN_overlay_v0.11.7-alpha.zip` |
-| Melvor Mod Loader 版 | 已经安装、或准备使用 Melvor Mod Loader 和其它模组 | `Melvor2_zh-CN_modloader_v0.11.7-alpha.zip` |
+| 解压覆盖层（不需要 Mod Loader） | 只想装中文、不使用其它模组 | `Melvor2_zh-CN_overlay_v0.11.8-alpha.zip` |
+| Melvor Mod Loader 版 | 已经安装、或准备使用 Melvor Mod Loader 和其它模组 | `Melvor2_zh-CN_modloader_v0.11.8-alpha.zip` |
 
 切换安装方式前，请先**完全退出游戏**（任务栏里也不要留着），并按下面对应章节卸掉旧的那一套，再安装新的。
 
@@ -37,6 +37,7 @@
    mod\
        zh_CN.po
        zh_CN_patch.gd
+       item_icons.json
    data_GamesByMalcs.Melvor2_windows_x86_64\
    ```
 
@@ -74,6 +75,7 @@
            ZhCNLocalization.dll
            zh_CN.po
            zh_CN_patch.gd
+           item_icons.json
            mod.json
    data_GamesByMalcs.Melvor2_windows_x86_64\
    ```
