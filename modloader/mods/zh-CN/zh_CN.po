@@ -894,8 +894,9 @@ msgstr ""
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
-"{Value:+0.##%;-#.##%} Product Quantity {LocalContext.Category.DisplayName} "
-"in {LocalContext.Component.Entity.DisplayName}"
+"{Value:+0.##%;-#.##%} Product Quantity for Category: "
+"{LocalContext.Category.DisplayName} in "
+"{LocalContext.Component.Entity.DisplayName}"
 msgstr ""
 "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}的 "
 "{LocalContext.Category.DisplayName}产品数量"
@@ -4079,27 +4080,27 @@ msgstr "加固灵魂箱子"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band I"
+msgid "Tracker's Band I"
 msgstr "追踪者指环I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band II"
+msgid "Tracker's Band II"
 msgstr "追踪者指环II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band III"
+msgid "Tracker's Band III"
 msgstr "追踪者指环III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band IV"
+msgid "Tracker's Band IV"
 msgstr "追踪者指环IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "Trackers Band V"
+msgid "Tracker's Band V"
 msgstr "追踪者指环V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
@@ -17732,40 +17733,40 @@ msgstr[1] "加固灵魂箱子"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band I"
-msgid_plural "Trackers Band I"
+msgid "Tracker's Band I"
+msgid_plural "Tracker's Band I"
 msgstr[0] "追踪者指环I"
 msgstr[1] "追踪者指环I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band II"
-msgid_plural "Trackers Band II"
+msgid "Tracker's Band II"
+msgid_plural "Tracker's Band II"
 msgstr[0] "追踪者指环II"
 msgstr[1] "追踪者指环II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band III"
-msgid_plural "Trackers Band III"
+msgid "Tracker's Band III"
+msgid_plural "Tracker's Band III"
 msgstr[0] "追踪者指环III"
 msgstr[1] "追踪者指环III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band IV"
-msgid_plural "Trackers Band IV"
+msgid "Tracker's Band IV"
+msgid_plural "Tracker's Band IV"
 msgstr[0] "追踪者指环IV"
 msgstr[1] "追踪者指环IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Trackers Band V"
-msgid_plural "Trackers Band V"
+msgid "Tracker's Band V"
+msgid_plural "Tracker's Band V"
 msgstr[0] "追踪者指环V"
 msgstr[1] "追踪者指环V"
 
@@ -19413,8 +19414,8 @@ msgstr[1] "连射双手十字弩"
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
-msgid "Blacksmiths Tongs"
-msgid_plural "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
+msgid_plural "Blacksmith's Tongs"
 msgstr[0] "铁匠钳"
 msgstr[1] "铁匠钳"
 
@@ -29946,8 +29947,8 @@ msgstr "主要加成2"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
-msgid "Hitting a weakspot deals (0.1 * Max HP + 3) damage"
-msgstr "命中弱点时造成（0.1 * 最大生命值 + 3）点伤害"
+msgid "Hitting a weakspot deals (0.1 * Max Tree HP + 3) damage"
+msgstr "命中弱点时造成（0.1 * 最大树木生命值 + 3）点伤害"
 
 #. TRANSLATORS: AstrologyNode.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -43049,7 +43050,7 @@ msgstr "我们……完成了。"
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid ""
-"The occasional pained grunt, or worse, the painted gurgles of someone who "
+"The occasional pained grunt, or worse, the pained gurgles of someone who "
 "was struck somewhere lethal, dampen your mood. You knew people would fall "
 "today. You can only imagine how the people on the hillside are faring. Just "
 "as your mind starts to lose focus, thinking about those you'd lose, you see "
@@ -57380,7 +57381,7 @@ msgstr "畜牧物品和材料"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
-msgid "HuntingTools"
+msgid "Hunting Tools"
 msgstr "狩猎工具"
 
 #. TRANSLATORS: ShopSubcategory.Description
@@ -78317,7 +78318,7 @@ msgstr "连射双手十字弩"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
-msgid "Blacksmiths Tongs"
+msgid "Blacksmith's Tongs"
 msgstr "铁匠钳"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
@@ -90789,3 +90790,48 @@ msgstr "将此装备于采矿技能以开采坠星"
 #: Data/Packages/MelvorBase.json
 msgid "Equip this in Mining to mine Golden Fallen Stars"
 msgstr "将此装备于采矿技能以开采黄金坠星"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Select Guild"
+msgstr "选择公会"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Task Categories"
+msgstr "任务类别"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Show Star Minimaps"
+msgstr "显示星座小地图"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Shop Category Order"
+msgstr "商店类别排序"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Order skill categories in the Shop by the default skill order, or alphabetically"
+msgstr "商店中的技能类别可按默认技能顺序或按字母顺序排列"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Alphabetical"
+msgstr "字母顺序"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Dropped by the Bog Bloomer"
+msgstr "由沼泽花妖掉落"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Found inside the Hobgolbin Chest"
+msgstr "可在大哥布林宝箱中找到"
+
+#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
+#. (official Locale/en_GB.po was not re-exported for this version)
+msgid "Found inside the Harvest Farm Chest"
+msgstr "可在丰收农场宝箱中找到"

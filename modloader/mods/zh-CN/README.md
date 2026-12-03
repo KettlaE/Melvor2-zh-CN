@@ -8,7 +8,7 @@
 
 - 适用游戏版本：Melvor Idle 2 `v0.11.8-alpha`（Windows）
 - 需要：Melvor Mod Loader **0.2.0 或更新**（按 0.3.0 的公开说明与 API 制作）
-- 翻译条目：14199 条（沿用我们现有的简体译文与用词约定）
+- 翻译条目：14208 条（沿用我们现有的简体译文与用词约定）
 - 本包**不会修改** `Melvor2.exe` 或存档
 
 解压覆盖层汉化（`override.cfg` + `mod\`）仍是独立的安装方式，并未被本包取代。两者都要用 Godot 的 `override.cfg`，**不能同时使用**。要用本包和其它 Mod Loader 模组一起玩，请先改用 Loader 的 `override.cfg`，再安装本包。
