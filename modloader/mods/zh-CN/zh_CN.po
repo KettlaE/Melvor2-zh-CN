@@ -4081,27 +4081,27 @@ msgstr "加固灵魂箱子"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tracker's Band I"
-msgstr "追踪者指环I"
+msgstr "追踪者腕带I"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tracker's Band II"
-msgstr "追踪者指环II"
+msgstr "追踪者腕带II"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tracker's Band III"
-msgstr "追踪者指环III"
+msgstr "追踪者腕带III"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tracker's Band IV"
-msgstr "追踪者指环IV"
+msgstr "追踪者腕带IV"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tracker's Band V"
-msgstr "追踪者指环V"
+msgstr "追踪者腕带V"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17735,40 +17735,40 @@ msgstr[1] "加固灵魂箱子"
 msgctxt "PluralName"
 msgid "Tracker's Band I"
 msgid_plural "Tracker's Band I"
-msgstr[0] "追踪者指环I"
-msgstr[1] "追踪者指环I"
+msgstr[0] "追踪者腕带I"
+msgstr[1] "追踪者腕带I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Tracker's Band II"
 msgid_plural "Tracker's Band II"
-msgstr[0] "追踪者指环II"
-msgstr[1] "追踪者指环II"
+msgstr[0] "追踪者腕带II"
+msgstr[1] "追踪者腕带II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Tracker's Band III"
 msgid_plural "Tracker's Band III"
-msgstr[0] "追踪者指环III"
-msgstr[1] "追踪者指环III"
+msgstr[0] "追踪者腕带III"
+msgstr[1] "追踪者腕带III"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Tracker's Band IV"
 msgid_plural "Tracker's Band IV"
-msgstr[0] "追踪者指环IV"
-msgstr[1] "追踪者指环IV"
+msgstr[0] "追踪者腕带IV"
+msgstr[1] "追踪者腕带IV"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Tracker's Band V"
 msgid_plural "Tracker's Band V"
-msgstr[0] "追踪者指环V"
-msgstr[1] "追踪者指环V"
+msgstr[0] "追踪者腕带V"
+msgstr[1] "追踪者腕带V"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20576,8 +20576,8 @@ msgstr[1] "符文胫甲（已升级）"
 msgctxt "PluralName"
 msgid "Rune Boots (u)"
 msgid_plural "Rune Boots (u)"
-msgstr[0] "符文头盔（已升级）"
-msgstr[1] "符文头盔（已升级）"
+msgstr[0] "符文靴（已升级）"
+msgstr[1] "符文靴（已升级）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -78559,7 +78559,7 @@ msgstr "符文胫甲（已升级）"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Rune Boots (u)"
-msgstr "符文头盔（已升级）"
+msgstr "符文靴（已升级）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
