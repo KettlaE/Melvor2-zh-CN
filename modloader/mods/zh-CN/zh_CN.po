@@ -185,9 +185,7 @@ msgstr "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}时的�
 msgid ""
 "{Value:0.##%} {Value:cond:<0?Decreased|>=0?Increased} Rock Break chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:cond:<0?Decreased|>=0?Increased} {Value:0.##%} "
-"{LocalContext.Component.Entity.DisplayName}的矿石碎裂几率"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0.##%} {LocalContext.Component.Entity.DisplayName}的矿石碎裂几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -205,10 +203,7 @@ msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} "
 "{LocalContext.Item.DisplayName} chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:cond:<0?Decreased|>=0?Increased} {Value:0%} "
-"{LocalContext.Component.Entity.DisplayName}获取{LocalContext.Item.DisplayName}"
-"的几率"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%} {LocalContext.Component.Entity.DisplayName}获取{LocalContext.Item.DisplayName}的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -254,9 +249,7 @@ msgstr "{Value:+0;-#}仓库空间"
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} chance for "
 "{LocalContext.Item.DisplayName} from burning Logs"
-msgstr ""
-"{Value:cond:<0?Decreased|>=0?Increased} {Value:0%}燃烧原木获得 "
-"{LocalContext.Item.DisplayName}的几率"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%}燃烧原木获得 {LocalContext.Item.DisplayName}的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -302,10 +295,7 @@ msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Rock Break chance for "
 "{LocalContext.Category.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} "
-"{LocalContext.Component.Entity.DisplayName}的 "
-"{LocalContext.Category.DisplayName}矿石碎裂几率"
+msgstr "{Value:0%} {Value:cond:<0?降低|>=0?提高} {LocalContext.Component.Entity.DisplayName}的 {LocalContext.Category.DisplayName}矿石碎裂几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -408,9 +398,7 @@ msgstr ""
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Special Item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} "
-"{LocalContext.Component.Entity.DisplayName}的特殊物品几率"
+msgstr "{Value:0%} {Value:cond:<0?降低|>=0?提高} {LocalContext.Component.Entity.DisplayName}的特殊物品几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -537,17 +525,17 @@ msgstr "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}的动�
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:+0.##%;-#.##%} chance for Ranching Animals to not consume Food"
-msgstr "{Value:+0.##%;-#.##%}牧场动物不消耗饲料的几率"
+msgstr "{Value:+0.##%;-#.##%}畜牧动物不消耗饲料的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:+0.##%;-#.##%} Ranching Animal Happiness"
-msgstr "{Value:+0.##%;-#.##%}牧场动物的幸福度"
+msgstr "{Value:+0.##%;-#.##%}畜牧动物的幸福度"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:+0.##%;-#.##%} chance for Ranching Enclosures to not degrade"
-msgstr "{Value:+0.##%;-#.##%}牧场围栏不损坏的几率"
+msgstr "{Value:+0.##%;-#.##%}畜牧围栏不损坏的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -747,12 +735,12 @@ msgstr "{Value:+0.##%;-#.##%}最高伤害"
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} maximum hit"
-msgstr "{Value:cond:<0?Decreased|>=0?Increased} {Value:0%}最高伤害"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%}最高伤害"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} resistance"
-msgstr "{Value:cond:<0?Decreased|>=0?Increased} {Value:0%}抵抗"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%}抵抗"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1015,10 +1003,7 @@ msgstr "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}的货�
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Rare Loot chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:0%} "
-"{Value:cond:<0?Decreased|>=0?Increased}{LocalContext.Component.Entity.Displa"
-"yName}的稀有战利品掉落几率"
+msgstr "{Value:0%} {Value:cond:<0?降低|>=0?提高}{LocalContext.Component.Entity.DisplayName}的稀有战利品掉落几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1057,10 +1042,7 @@ msgstr "{Value:+0;-#}光照"
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Currency Loot chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:0%} "
-"{Value:cond:<0?Decreased|>=0?Increased}{LocalContext.Component.Entity.Displa"
-"yName}获取货币战利品的几率"
+msgstr "{Value:0%} {Value:cond:<0?降低|>=0?提高}{LocalContext.Component.Entity.DisplayName}获取货币战利品的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1199,7 +1181,7 @@ msgstr "{Value:+0;-#}战力值"
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid "{Value:+0;-#} {LocalContext.DamageType.DisplayName} Protection Rating"
-msgstr "{Value:+0;-#} {LocalContext.DamageType.DisplayName}防御值"
+msgstr "{Value:+0;-#} {LocalContext.DamageType.DisplayName}防护值"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1484,16 +1466,14 @@ msgstr ""
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Common Loot chance in "
 "Thieving"
-msgstr "{Value:cond:<0?Decreased|>=0?Increased}{Value:0%}扒窃时获得常规战利品的几率"
+msgstr "{Value:cond:<0?降低|>=0?提高}{Value:0%}扒窃时获得常规战利品的几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Output chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:cond:<0?Decreased|>=0?Increased} "
-"{Value:0%}{LocalContext.Component.Entity.DisplayName}时的产出几率"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%}{LocalContext.Component.Entity.DisplayName}时的产出几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -1927,10 +1907,7 @@ msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} Rock Break chance for "
 "{LocalContext.Recipe.DisplayName} in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{Value:cond:<0?Decreased|>=0?Increased} {Value:0%} "
-"{LocalContext.Component.Entity.DisplayName}时针对{LocalContext.Recipe.DisplayNa"
-"me}的矿石碎裂几率"
+msgstr "{Value:cond:<0?降低|>=0?提高} {Value:0%} {LocalContext.Component.Entity.DisplayName}时针对{LocalContext.Recipe.DisplayName}的矿石碎裂几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -2006,9 +1983,7 @@ msgstr ""
 msgid ""
 "{Value:0%} {Value:cond:<0?Decreased|>=0?Increased} on hit item chance in "
 "{LocalContext.Component.Entity.DisplayName}"
-msgstr ""
-"{LocalContext.Component.Entity.DisplayName}时，{Value:cond:<0?Decreased|>=0?In"
-"creased} {Value:0%}命中时触发物品几率"
+msgstr "{LocalContext.Component.Entity.DisplayName}时，{Value:cond:<0?降低|>=0?提高} {Value:0%}命中时触发物品几率"
 
 #. TRANSLATORS: ComponentModifierDescription.TemplateString
 #: Data/Packages/MelvorBase.json
@@ -2840,7 +2815,7 @@ msgstr "枫木弓"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Bow"
-msgstr "紫衫木弓"
+msgstr "紫杉木弓"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -2877,7 +2852,7 @@ msgstr "枫木回旋镖"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Boomerang"
-msgstr "紫衫木回旋镖"
+msgstr "紫杉木回旋镖"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -3958,7 +3933,7 @@ msgstr "加固的线"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified String"
-msgstr "强化的线"
+msgstr "坚固的线"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -3974,7 +3949,7 @@ msgstr "加固圈套陷阱"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Snare"
-msgstr "强化圈套陷阱"
+msgstr "坚固圈套陷阱"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -3985,12 +3960,12 @@ msgstr "基础小型捕鸟用具"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Small Bird Catcher"
-msgstr "强化小型捕鸟用具"
+msgstr "加固小型捕鸟用具"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Small Bird Catcher"
-msgstr "加固小型捕鸟用具"
+msgstr "坚固小型捕鸟用具"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -4006,23 +3981,23 @@ msgstr "加固捕网"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Net"
-msgstr "强化捕网"
+msgstr "坚固捕网"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Basic Large Bird Net"
-msgstr "基础大型捕鸟用具"
+msgstr "基础大型鸟类捕网"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Large Bird Net"
-msgstr "强化大型捕鸟用具"
+msgstr "加固大型鸟类捕网"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Large Bird Net"
-msgstr "加固大型捕鸟用具"
+msgstr "坚固大型鸟类捕网"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -4033,12 +4008,12 @@ msgstr "基础陷阱坑"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Pitfall Trap"
-msgstr "强化陷阱坑"
+msgstr "加固陷阱坑"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Pitfall Trap"
-msgstr "加固陷阱坑"
+msgstr "坚固陷阱坑"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -4049,12 +4024,12 @@ msgstr "基础捕蝶套组"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Butterfly Kits"
-msgstr "强化捕蝶套组"
+msgstr "加固捕蝶套组"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Butterfly Kits"
-msgstr "加固捕蝶套组"
+msgstr "坚固捕蝶套组"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #. ShopPurchase.DisplayName
@@ -4071,12 +4046,12 @@ msgstr "基础灵魂箱子"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Spirit Box"
-msgstr "强化灵魂箱子"
+msgstr "加固灵魂箱子"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Spirit Box"
-msgstr "加固灵魂箱子"
+msgstr "坚固灵魂箱子"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -4311,7 +4286,7 @@ msgstr "幽灵护符"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Gar Belra Ring"
-msgstr "加拉·贝尔拉戒指"
+msgstr "加尔·贝尔拉戒指"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -4321,7 +4296,7 @@ msgstr "芬·贝尔拉戒指"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Cul Belra Ring"
-msgstr "库·贝尔拉戒指"
+msgstr "库尔·贝尔拉戒指"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -4912,17 +4887,17 @@ msgstr "幽灵箭矢"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Stoners Pickaxe"
-msgstr "石匠镐头"
+msgstr "石匠镐"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Essence Imbued Pickaxe"
-msgstr "精华灌注镐头"
+msgstr "精华灌注镐"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Infernal Pickaxe"
-msgstr "地狱镐头"
+msgstr "地狱镐"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -4957,12 +4932,12 @@ msgstr "基础托拉格陷阱"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Torag Trap"
-msgstr "强化托拉格陷阱"
+msgstr "加固托拉格陷阱"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Torag Trap"
-msgstr "加固托拉格陷阱"
+msgstr "坚固托拉格陷阱"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -5482,7 +5457,7 @@ msgstr "黑暗灵魂箱子"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Black Opal Bolts"
-msgstr "黑蛋白石靴"
+msgstr "黑蛋白石弩箭"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -5517,7 +5492,7 @@ msgstr "龙符文食物袋"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Gemstone Pickaxe"
-msgstr "宝石镐头"
+msgstr "宝石镐"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -5552,7 +5527,7 @@ msgstr "钢制岩锚"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Woodcutter's Axe"
-msgstr "强化木匠斧"
+msgstr "加固木匠斧"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -5688,7 +5663,7 @@ msgstr "帆布"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Rope"
-msgstr "强化绳索"
+msgstr "加固绳索"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -7323,7 +7298,7 @@ msgstr "鲜血巫师"
 #. TRANSLATORS: EquipmentSetBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Wizard"
-msgstr "沉沦巫师"
+msgstr "溺亡巫师"
 
 #. TRANSLATORS: EquipmentSetBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -7614,22 +7589,22 @@ msgstr "钉头锤"
 #. TRANSLATORS: LoadoutSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Loadout 1"
-msgstr "装备配置1"
+msgstr "配装1"
 
 #. TRANSLATORS: LoadoutSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Loadout 2"
-msgstr "装备配置2"
+msgstr "配装2"
 
 #. TRANSLATORS: LoadoutSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Loadout 3"
-msgstr "装备配置3"
+msgstr "配装3"
 
 #. TRANSLATORS: LoadoutSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Loadout 4"
-msgstr "装备配置4"
+msgstr "配装4"
 
 #. TRANSLATORS: Imbuement.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8087,7 +8062,7 @@ msgstr "伐木等级5"
 #. TRANSLATORS: MasteryGuildBonus.CustomDescription
 #: Data/Packages/MelvorBase.json
 msgid "Unlocks an extra [color=#FFD16D]Toolbelt Slot[/color] for this Skill"
-msgstr "为此技能解锁一个额外的[color=#FFD16D]工具栏位[/color]"
+msgstr "为此技能解锁一个额外的[color=#FFD16D]工具带栏位[/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8140,7 +8115,7 @@ msgstr "钓鱼等级5"
 msgid ""
 "[color=#E9DFC1]Unlocks an extra [color=#FFD16D]Toolbelt Slot[/color] for "
 "this Skill[/color]"
-msgstr "[color=#E9DFC1]为该技能[/color]解锁额外的[color=#FFD16D]工具栏位[/color]"
+msgstr "[color=#E9DFC1]为该技能[/color]解锁额外的[color=#FFD16D]工具带栏位[/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8321,10 +8296,8 @@ msgid ""
 "Unlocks [color=#FFD16D]Tan's Tanning Emporium[/color] in the [img "
 "height=1.25em]res://Assets/Icons/Shop_64.png[/img] Shop (Crafting)[/color]"
 msgstr ""
-"[color=#E9DFC1]为该技能解锁额外的[color=#FFD16D]工具栏位[/color] \n"
-"在[img "
-"height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（制造）解锁[color=#FFD16D]塔恩的"
-"鞣制中心[/color]"
+"[color=#E9DFC1]为该技能解锁额外的[color=#FFD16D]工具带栏位[/color] \n"
+"在[img height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（制造）解锁[color=#FFD16D]坦恩制革商行[/color][/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8573,7 +8546,7 @@ msgid ""
 "this Skill\n"
 "Coming Soon - Unlocks Potion Purifier[/color]"
 msgstr ""
-"[color=#E9DFC1]为该技能解锁额外的[color=#FFD16D]工具栏位[/color]\n"
+"[color=#E9DFC1]为该技能解锁额外的[color=#FFD16D]工具带栏位[/color]\n"
 "即将推出 - 解锁药水精炼台[/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
@@ -12012,8 +11985,8 @@ msgstr[1] "桃花心木"
 msgctxt "PluralName"
 msgid "Yew Log"
 msgid_plural "Yew Logs"
-msgstr[0] "紫衫木"
-msgstr[1] "紫衫木"
+msgstr[0] "紫杉木"
+msgstr[1] "紫杉木"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -13440,8 +13413,8 @@ msgstr[1] "桃花心木种子"
 msgctxt "PluralName"
 msgid "Yew Tree Seed"
 msgid_plural "Yew Tree Seeds"
-msgstr[0] "紫衫树种子"
-msgstr[1] "紫衫树种子"
+msgstr[0] "紫杉树种子"
+msgstr[1] "紫杉树种子"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -13496,8 +13469,8 @@ msgstr[1] "枫木弓"
 msgctxt "PluralName"
 msgid "Yew Bow"
 msgid_plural "Yew Bows"
-msgstr[0] "紫衫木弓"
-msgstr[1] "紫衫木弓"
+msgstr[0] "紫杉木弓"
+msgstr[1] "紫杉木弓"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -14193,8 +14166,8 @@ msgstr[1] "枫木回旋镖"
 msgctxt "PluralName"
 msgid "Yew Boomerang"
 msgid_plural "Yew Boomerangs"
-msgstr[0] "紫衫木回旋镖"
-msgstr[1] "紫衫木回旋镖"
+msgstr[0] "紫杉木回旋镖"
+msgstr[1] "紫杉木回旋镖"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -16773,7 +16746,7 @@ msgstr[1] "谷物"
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
 msgid "Food for some animals in Ranching."
-msgstr "特定牧场动物的食物。"
+msgstr "特定畜牧动物的食物。"
 
 #. TRANSLATORS: Item.DisplayName
 #. RanchingAnimal.DisplayName
@@ -17330,8 +17303,8 @@ msgstr[1] "加固圈套陷阱"
 msgctxt "PluralName"
 msgid "Fortified Snare"
 msgid_plural "Fortified Snares"
-msgstr[0] "强化圈套陷阱"
-msgstr[1] "强化圈套陷阱"
+msgstr[0] "坚固圈套陷阱"
+msgstr[1] "坚固圈套陷阱"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17351,16 +17324,16 @@ msgstr "狩猎时使用的小型捕鸟用具。"
 msgctxt "PluralName"
 msgid "Reinforced Small Bird Catcher"
 msgid_plural "Reinforced Small Bird Catchers"
-msgstr[0] "强化小型捕鸟用具"
-msgstr[1] "强化小型捕鸟用具"
+msgstr[0] "加固小型捕鸟用具"
+msgstr[1] "加固小型捕鸟用具"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Small Bird Catcher"
 msgid_plural "Fortified Small Bird Catchers"
-msgstr[0] "加固小型捕鸟用具"
-msgstr[1] "加固小型捕鸟用具"
+msgstr[0] "坚固小型捕鸟用具"
+msgstr[1] "坚固小型捕鸟用具"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17559,8 +17532,8 @@ msgstr[1] "贝尔拉结晶"
 msgctxt "PluralName"
 msgid "Gar Torag Core"
 msgid_plural "Gar Torag Core"
-msgstr[0] "加拉·托拉格核心"
-msgstr[1] "加拉·托拉格核心"
+msgstr[0] "加尔·托拉格核心"
+msgstr[1] "加尔·托拉格核心"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17575,8 +17548,8 @@ msgstr[1] "芬·托拉格核心"
 msgctxt "PluralName"
 msgid "Cul Torag Core"
 msgid_plural "Cul Torag Core"
-msgstr[0] "库·托拉格核心"
-msgstr[1] "库·托拉格核心"
+msgstr[0] "库尔·托拉格核心"
+msgstr[1] "库尔·托拉格核心"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17599,8 +17572,8 @@ msgstr[1] "加固的线"
 msgctxt "PluralName"
 msgid "Fortified String"
 msgid_plural "Fortified String"
-msgstr[0] "强化的线"
-msgstr[1] "强化的线"
+msgstr[0] "坚固的线"
+msgstr[1] "坚固的线"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17623,32 +17596,32 @@ msgstr[1] "加固捕网"
 msgctxt "PluralName"
 msgid "Fortified Net"
 msgid_plural "Fortified Net"
-msgstr[0] "强化捕网"
-msgstr[1] "强化捕网"
+msgstr[0] "坚固捕网"
+msgstr[1] "坚固捕网"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Basic Large Bird Net"
 msgid_plural "Basic Large Bird Net"
-msgstr[0] "基础大型捕鸟用具"
-msgstr[1] "基础大型捕鸟用具"
+msgstr[0] "基础大型鸟类捕网"
+msgstr[1] "基础大型鸟类捕网"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Reinforced Large Bird Net"
 msgid_plural "Reinforced Large Bird Net"
-msgstr[0] "强化大型捕鸟用具"
-msgstr[1] "强化大型捕鸟用具"
+msgstr[0] "加固大型鸟类捕网"
+msgstr[1] "加固大型鸟类捕网"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Large Bird Net"
 msgid_plural "Fortified Large Bird Net"
-msgstr[0] "加固大型捕鸟用具"
-msgstr[1] "加固大型捕鸟用具"
+msgstr[0] "坚固大型鸟类捕网"
+msgstr[1] "坚固大型鸟类捕网"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17663,16 +17636,16 @@ msgstr[1] "基础陷阱坑"
 msgctxt "PluralName"
 msgid "Reinforced Pitfall Trap"
 msgid_plural "Reinforced Pitfall Trap"
-msgstr[0] "强化陷阱坑"
-msgstr[1] "强化陷阱坑"
+msgstr[0] "加固陷阱坑"
+msgstr[1] "加固陷阱坑"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Pitfall Trap"
 msgid_plural "Fortified Pitfall Trap"
-msgstr[0] "加固陷阱坑"
-msgstr[1] "加固陷阱坑"
+msgstr[0] "坚固陷阱坑"
+msgstr[1] "坚固陷阱坑"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17695,16 +17668,16 @@ msgstr[1] "基础捕蝶套组"
 msgctxt "PluralName"
 msgid "Reinforced Butterfly Kit"
 msgid_plural "Reinforced Butterfly Kits"
-msgstr[0] "强化捕蝶套组"
-msgstr[1] "强化捕蝶套组"
+msgstr[0] "加固捕蝶套组"
+msgstr[1] "加固捕蝶套组"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Butterfly Kit"
 msgid_plural "Fortified Butterfly Kits"
-msgstr[0] "加固捕蝶套组"
-msgstr[1] "加固捕蝶套组"
+msgstr[0] "坚固捕蝶套组"
+msgstr[1] "坚固捕蝶套组"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -17719,16 +17692,16 @@ msgstr[1] "基础灵魂箱子"
 msgctxt "PluralName"
 msgid "Reinforced Spirit Box"
 msgid_plural "Reinforced Spirit Box"
-msgstr[0] "强化灵魂箱子"
-msgstr[1] "强化灵魂箱子"
+msgstr[0] "加固灵魂箱子"
+msgstr[1] "加固灵魂箱子"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Spirit Box"
 msgid_plural "Fortified Spirit Box"
-msgstr[0] "加固灵魂箱子"
-msgstr[1] "加固灵魂箱子"
+msgstr[0] "坚固灵魂箱子"
+msgstr[1] "坚固灵魂箱子"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18103,8 +18076,8 @@ msgstr[1] "幽灵护符"
 msgctxt "PluralName"
 msgid "Gar Belra Ring"
 msgid_plural "Gar Belra Ring"
-msgstr[0] "加拉·贝尔拉戒指"
-msgstr[1] "加拉·贝尔拉戒指"
+msgstr[0] "加尔·贝尔拉戒指"
+msgstr[1] "加尔·贝尔拉戒指"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18119,8 +18092,8 @@ msgstr[1] "芬·贝尔拉戒指"
 msgctxt "PluralName"
 msgid "Cul Belra Ring"
 msgid_plural "Cul Belra Ring"
-msgstr[0] "库·贝尔拉戒指"
-msgstr[1] "库·贝尔拉戒指"
+msgstr[0] "库尔·贝尔拉戒指"
+msgstr[1] "库尔·贝尔拉戒指"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18950,8 +18923,8 @@ msgstr[1] "远古狮鹫战利品（收藏品）"
 msgctxt "PluralName"
 msgid "Alpha Gar Torag Trophy (c)"
 msgid_plural "Alpha Gar Torag Trophy (c)"
-msgstr[0] "加拉·托拉格首领战利品（收藏品）"
-msgstr[1] "加拉·托拉格首领战利品（收藏品）"
+msgstr[0] "加尔·托拉格首领战利品（收藏品）"
+msgstr[1] "加尔·托拉格首领战利品（收藏品）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -18966,8 +18939,8 @@ msgstr[1] "芬·托拉格首领战利品（收藏品）"
 msgctxt "PluralName"
 msgid "Alpha Cul Torag Trophy (c)"
 msgid_plural "Alpha Cul Torag Trophy (c)"
-msgstr[0] "库·托拉格首领战利品（收藏品）"
-msgstr[1] "库·托拉格首领战利品（收藏品）"
+msgstr[0] "库尔·托拉格首领战利品（收藏品）"
+msgstr[1] "库尔·托拉格首领战利品（收藏品）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20456,8 +20429,8 @@ msgstr[1] "鲜血收割镰刀"
 msgctxt "PluralName"
 msgid "Scorpion Sting Mallet"
 msgid_plural "Scorpion Sting Mallet"
-msgstr[0] "蝎尾蛰刺大锤"
-msgstr[1] "蝎尾蛰刺大锤"
+msgstr[0] "蝎尾螫刺大锤"
+msgstr[1] "蝎尾螫刺大锤"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20472,8 +20445,8 @@ msgstr[1] "黑暗深渊大锤"
 msgctxt "PluralName"
 msgid "Drowned Defender"
 msgid_plural "Drowned Defender"
-msgstr[0] "沉沦护身匕首"
-msgstr[1] "沉沦护身匕首"
+msgstr[0] "溺亡护身匕首"
+msgstr[1] "溺亡护身匕首"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20709,8 +20682,8 @@ msgstr[1] "鲜血靴"
 msgctxt "PluralName"
 msgid "Drowned Helmet"
 msgid_plural "Drowned Helmet"
-msgstr[0] "沉沦头盔"
-msgstr[1] "沉沦头盔"
+msgstr[0] "溺亡头盔"
+msgstr[1] "溺亡头盔"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20725,24 +20698,24 @@ msgstr[1] "母巢帽"
 msgctxt "PluralName"
 msgid "Drowned Platebody"
 msgid_plural "Drowned Platebody"
-msgstr[0] "沉沦胸甲"
-msgstr[1] "沉沦胸甲"
+msgstr[0] "溺亡胸甲"
+msgstr[1] "溺亡胸甲"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Platelegs"
 msgid_plural "Drowned Platelegs"
-msgstr[0] "沉沦胫甲"
-msgstr[1] "沉沦胫甲"
+msgstr[0] "溺亡胫甲"
+msgstr[1] "溺亡胫甲"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Boots"
 msgid_plural "Drowned Boots"
-msgstr[0] "沉沦靴"
-msgstr[1] "沉沦靴"
+msgstr[0] "溺亡靴"
+msgstr[1] "溺亡靴"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20837,24 +20810,24 @@ msgstr[1] "鲜血之心手套"
 msgctxt "PluralName"
 msgid "Drowned Hat"
 msgid_plural "Drowned Hat"
-msgstr[0] "沉沦帽"
-msgstr[1] "沉沦帽"
+msgstr[0] "溺亡帽"
+msgstr[1] "溺亡帽"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Robe"
 msgid_plural "Drowned Robes"
-msgstr[0] "沉沦长袍"
-msgstr[1] "沉沦长袍"
+msgstr[0] "溺亡长袍"
+msgstr[1] "溺亡长袍"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Bottoms"
 msgid_plural "Drowned Bottoms"
-msgstr[0] "沉沦下装"
-msgstr[1] "沉沦下装"
+msgstr[0] "溺亡下装"
+msgstr[1] "溺亡下装"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20981,32 +20954,32 @@ msgstr[1] "鲜血长裤"
 msgctxt "PluralName"
 msgid "Drowned Vambraces"
 msgid_plural "Drowned Vambraces"
-msgstr[0] "沉沦护腕"
-msgstr[1] "沉沦护腕"
+msgstr[0] "溺亡护腕"
+msgstr[1] "溺亡护腕"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Cowl"
 msgid_plural "Drowned Cowl"
-msgstr[0] "沉沦兜帽"
-msgstr[1] "沉沦兜帽"
+msgstr[0] "溺亡兜帽"
+msgstr[1] "溺亡兜帽"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Body"
 msgid_plural "Drowned Body"
-msgstr[0] "沉沦背心"
-msgstr[1] "沉沦背心"
+msgstr[0] "溺亡背心"
+msgstr[1] "溺亡背心"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Drowned Chaps"
 msgid_plural "Drowned Chaps"
-msgstr[0] "沉沦长裤"
-msgstr[1] "沉沦长裤"
+msgstr[0] "溺亡长裤"
+msgstr[1] "溺亡长裤"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -21253,8 +21226,8 @@ msgstr[1] "心灵汲取饰章"
 msgctxt "PluralName"
 msgid "Drowned Orb"
 msgid_plural "Drowned Orb"
-msgstr[0] "沉没之球"
-msgstr[1] "沉没之球"
+msgstr[0] "溺亡之球"
+msgstr[1] "溺亡之球"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23352,8 +23325,8 @@ msgstr[1] "金块"
 msgctxt "PluralName"
 msgid "Stoner's Pickaxe (Damaged)"
 msgid_plural "Stoner's Pickaxe (Damaged)"
-msgstr[0] "石匠镐头（已损坏）"
-msgstr[1] "石匠镐头（已损坏）"
+msgstr[0] "石匠镐（已损坏）"
+msgstr[1] "石匠镐（已损坏）"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
@@ -23365,40 +23338,40 @@ msgstr "你需要在锻造的地方修复这个。"
 msgctxt "PluralName"
 msgid "Stoner's Pickaxe"
 msgid_plural "Stoner's Pickaxe"
-msgstr[0] "石匠镐头"
-msgstr[1] "石匠镐头"
+msgstr[0] "石匠镐"
+msgstr[1] "石匠镐"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Essence Imbued Pickaxe (Damaged)"
 msgid_plural "Essence Imbued Pickaxe (Damaged)"
-msgstr[0] "精华灌注镐头（已损坏）"
-msgstr[1] "精华灌注镐头（已损坏）"
+msgstr[0] "精华灌注镐（已损坏）"
+msgstr[1] "精华灌注镐（已损坏）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Essence Imbued Pickaxe"
 msgid_plural "Essence Imbued Pickaxe"
-msgstr[0] "精华灌注镐头"
-msgstr[1] "精华灌注镐头"
+msgstr[0] "精华灌注镐"
+msgstr[1] "精华灌注镐"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Infernal Pickaxe (Damaged)"
 msgid_plural "Infernal Pickaxe (Damaged)"
-msgstr[0] "地狱镐头（已损坏）"
-msgstr[1] "地狱镐头（已损坏）"
+msgstr[0] "地狱镐（已损坏）"
+msgstr[1] "地狱镐（已损坏）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Infernal Pickaxe"
 msgid_plural "Infernal Pickaxe"
-msgstr[0] "地狱镐头"
-msgstr[1] "地狱镐头"
+msgstr[0] "地狱镐"
+msgstr[1] "地狱镐"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -23413,8 +23386,8 @@ msgstr[1] "灵巧印记"
 msgctxt "PluralName"
 msgid "Light Headwear"
 msgid_plural "Light Headwear"
-msgstr[0] "轻薄帽子"
-msgstr[1] "轻薄帽子"
+msgstr[0] "轻便帽子"
+msgstr[1] "轻便帽子"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
@@ -23426,16 +23399,16 @@ msgstr "套装加成（装备3件轻薄装备）：灵巧间隔 -2%"
 msgctxt "PluralName"
 msgid "Light Body"
 msgid_plural "Light Bodies"
-msgstr[0] "轻薄背心"
-msgstr[1] "轻薄背心"
+msgstr[0] "轻便背心"
+msgstr[1] "轻便背心"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Light Pants"
 msgid_plural "Light Pants"
-msgstr[0] "轻薄裤子"
-msgstr[1] "轻薄裤子"
+msgstr[0] "轻便裤子"
+msgstr[1] "轻便裤子"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24210,16 +24183,16 @@ msgstr[1] "基础托拉格陷阱"
 msgctxt "PluralName"
 msgid "Reinforced Torag Trap"
 msgid_plural "Reinforced Torag Trap"
-msgstr[0] "强化托拉格陷阱"
-msgstr[1] "强化托拉格陷阱"
+msgstr[0] "加固托拉格陷阱"
+msgstr[1] "加固托拉格陷阱"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Fortified Torag Trap"
 msgid_plural "Fortified Torag Trap"
-msgstr[0] "加固托拉格陷阱"
-msgstr[1] "加固托拉格陷阱"
+msgstr[0] "坚固托拉格陷阱"
+msgstr[1] "坚固托拉格陷阱"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24274,8 +24247,8 @@ msgstr[1] "沙漠香料罐"
 msgctxt "PluralName"
 msgid "Sand Drake Scale"
 msgid_plural "Sand Drake Scales"
-msgstr[0] "沙龙蜥鳞片"
-msgstr[1] "沙龙蜥鳞片"
+msgstr[0] "沙漠龙蜥鳞片"
+msgstr[1] "沙漠龙蜥鳞片"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25572,8 +25545,8 @@ msgstr[1] "镀金优雅背心"
 msgctxt "PluralName"
 msgid "Gilded Graceful Pants"
 msgid_plural "Gilded Graceful Pants"
-msgstr[0] "镀金裤子"
-msgstr[1] "镀金裤子"
+msgstr[0] "镀金优雅裤子"
+msgstr[1] "镀金优雅裤子"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25857,16 +25830,16 @@ msgstr[1] "红色星光蛋白石（收藏品）"
 msgctxt "PluralName"
 msgid "Gemstone Pickaxe (Damaged)"
 msgid_plural "Gemstone Pickaxe (Damaged)"
-msgstr[0] "宝石镐头（已损坏）"
-msgstr[1] "宝石镐头（已损坏）"
+msgstr[0] "宝石镐（已损坏）"
+msgstr[1] "宝石镐（已损坏）"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Gemstone Pickaxe"
 msgid_plural "Gemstone Pickaxe"
-msgstr[0] "宝石镐头"
-msgstr[1] "宝石镐头"
+msgstr[0] "宝石镐"
+msgstr[1] "宝石镐"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25905,8 +25878,8 @@ msgstr[1] "黑蛋白石金护符"
 msgctxt "PluralName"
 msgid "Black Opal Bolts"
 msgid_plural "Black Opal Bolts"
-msgstr[0] "黑蛋白石靴"
-msgstr[1] "黑蛋白石靴"
+msgstr[0] "黑蛋白石弩箭"
+msgstr[1] "黑蛋白石弩箭"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26137,8 +26110,8 @@ msgstr[1] "钢制岩锚"
 msgctxt "PluralName"
 msgid "Reinforced Woodcutter's Axe"
 msgid_plural "Reinforced Woodcutter's Axes"
-msgstr[0] "强化木匠斧"
-msgstr[1] "强化木匠斧"
+msgstr[0] "加固木匠斧"
+msgstr[1] "加固木匠斧"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26489,8 +26462,8 @@ msgstr[1] "温暖手套"
 msgctxt "PluralName"
 msgid "Reinforced Rope"
 msgid_plural "Reinforced Ropes"
-msgstr[0] "强化绳索"
-msgstr[1] "强化绳索"
+msgstr[0] "加固绳索"
+msgstr[1] "加固绳索"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26853,27 +26826,27 @@ msgstr "硬质皮革装备"
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Studded Leather Gear"
-msgstr "饰钉皮革装备"
+msgstr "铆钉皮革装备"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Elk Leather Gear"
-msgstr "马鹿皮装备"
+msgstr "马鹿皮革装备"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Hard Elk Leather Gear"
-msgstr "硬质马鹿皮装备"
+msgstr "硬质马鹿皮革装备"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Studded Elk Leather Gear"
-msgstr "饰钉马鹿皮装备"
+msgstr "铆钉马鹿皮革装备"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Caribou Leather Gear"
-msgstr "驯鹿皮装备"
+msgstr "驯鹿皮革装备"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27028,7 +27001,7 @@ msgstr "条纹野兽伪装"
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Striped Satchels"
-msgstr "条纹挎包"
+msgstr "条纹捕猎包"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #. ShopPurchase.DisplayName
@@ -31277,7 +31250,7 @@ msgstr "龙纹岩猛袭"
 #. Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Dracolith Spitfire"
-msgstr "龙纹岩喷火"
+msgstr "龙纹岩喷火者"
 
 #. TRANSLATORS: Attack.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -32290,7 +32263,7 @@ msgstr "溺亡主脑"
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Kraken, the Drowned Overlord"
-msgstr "溺亡步枪手"
+msgstr "溺亡霸主克拉肯"
 
 #. TRANSLATORS: Enemy.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -33592,7 +33565,7 @@ msgstr "桃花心木"
 #. WoodcuttingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Tree"
-msgstr "紫衫树"
+msgstr "紫杉树"
 
 #. TRANSLATORS: FarmingRecipe.DisplayName
 #. WoodcuttingRecipe.DisplayName
@@ -33756,7 +33729,7 @@ msgstr "枫树篝火"
 #. TRANSLATORS: FiremakingBonfire.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Bonfire"
-msgstr "紫衫树篝火"
+msgstr "紫杉树篝火"
 
 #. TRANSLATORS: FiremakingBonfire.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -33816,7 +33789,7 @@ msgstr "桃花心木"
 #. TRANSLATORS: FiremakingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Log"
-msgstr "紫衫木"
+msgstr "紫杉木"
 
 #. TRANSLATORS: FiremakingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -34924,7 +34897,7 @@ msgstr "草原兔"
 #. TRANSLATORS: HuntingAnimal.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Wild Elk"
-msgstr "野生麋鹿"
+msgstr "野生马鹿"
 
 #. TRANSLATORS: HuntingAnimal.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -35215,17 +35188,17 @@ msgstr "鲜血獠牙蛛"
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Starhorn Elk"
-msgstr "星角麋鹿"
+msgstr "星角马鹿"
 
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Tame Elk"
-msgstr "温顺麋鹿"
+msgstr "温顺马鹿"
 
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Frostmane Elk"
-msgstr "霜鬃麋鹿"
+msgstr "霜鬃马鹿"
 
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -35390,7 +35363,7 @@ msgstr "首领库尔·托拉格"
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Alpha Belra Torag"
-msgstr "首领贝尔·拉托拉格"
+msgstr "首领贝尔拉·托拉格"
 
 #. TRANSLATORS: HuntingAnimalSpecies.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -54572,82 +54545,82 @@ msgstr "将伐木用的斧头升级为龙岩斧"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Copper Pickaxe"
-msgstr "铜镐头"
+msgstr "铜镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining"
-msgstr "升级采矿用的镐头"
+msgstr "升级采矿用的镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Iron Pickaxe"
-msgstr "铁镐头"
+msgstr "铁镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Iron"
-msgstr "将采矿用的镐升级为铁镐头"
+msgstr "将采矿用的镐升级为铁镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Steel Pickaxe"
-msgstr "钢镐头"
+msgstr "钢镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Steel"
-msgstr "将采矿用的镐升级为钢镐头"
+msgstr "将采矿用的镐升级为钢镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Mithril Pickaxe"
-msgstr "秘银镐头"
+msgstr "秘银镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Mithril"
-msgstr "将采矿用的镐升级为秘银镐头"
+msgstr "将采矿用的镐升级为秘银镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Adamant Pickaxe"
-msgstr "精金镐头"
+msgstr "精金镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Adamant"
-msgstr "将采矿用的镐升级为精金镐头"
+msgstr "将采矿用的镐升级为精金镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Rune Pickaxe"
-msgstr "符文镐头"
+msgstr "符文镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Rune"
-msgstr "将采矿用的镐升级为符文镐头"
+msgstr "将采矿用的镐升级为符文镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Dawnsteel Pickaxe"
-msgstr "黎明钢镐头"
+msgstr "黎明钢镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Dawnsteel"
-msgstr "将采矿用的镐升级为黎明钢镐头"
+msgstr "将采矿用的镐升级为黎明钢镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Dragon Pickaxe"
-msgstr "龙岩镐头"
+msgstr "龙岩镐"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades the Pickaxe for Mining to Dragon"
-msgstr "将采矿用的镐升级为龙岩镐头"
+msgstr "将采矿用的镐升级为龙岩镐"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -54782,7 +54755,7 @@ msgstr "将钓鱼用的钓竿升级为精金钓竿"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Rune Fishing Rod"
-msgstr "竿符文钓竿"
+msgstr "符文钓竿"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
@@ -54792,7 +54765,7 @@ msgstr "将钓鱼用的钓竿升级为符文钓竿"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Dawnsteel Fishing Rod"
-msgstr "黎明钢钓"
+msgstr "黎明钢钓竿"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
@@ -54897,7 +54870,7 @@ msgstr "将烹饪用的灶台升级为龙岩灶台"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Copper Fire Pit"
-msgstr "铜制火塘"
+msgstr "铜火塘"
 
 #. TRANSLATORS: ShopPurchase.Description
 #: Data/Packages/MelvorBase.json
@@ -55443,7 +55416,7 @@ msgstr "柚木追踪杖"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Tracking Stick"
-msgstr "紫衫木追踪杖"
+msgstr "紫杉木追踪杖"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55508,7 +55481,7 @@ msgstr "桃花心木兽哨"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Animal Whistle"
-msgstr "紫衫木兽哨"
+msgstr "紫杉木兽哨"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -55669,17 +55642,17 @@ msgstr "基础符文补给"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Stinging Nest - Area Effect Removal"
-msgstr "毒刺巢穴 - 区域效果抵消"
+msgstr "刺痛之巢 - 区域效果抵消"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Toxic Bog - Area Effect Removal"
-msgstr "剧毒沼泽 - 区域效果抵消"
+msgstr "剧毒泥沼 - 区域效果抵消"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Dragon's Pass - Area Effect Removal"
-msgstr "巨龙山口 - 区域效果抵消"
+msgstr "巨龙关口 - 区域效果抵消"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -56084,17 +56057,17 @@ msgstr "迅捷靴"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Light Headwear"
-msgstr "轻薄帽子"
+msgstr "轻便帽子"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Light Body"
-msgstr "轻薄背心"
+msgstr "轻便背心"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Light Pants"
-msgstr "轻薄裤子"
+msgstr "轻便裤子"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -56807,7 +56780,7 @@ msgstr "枫木斧柄"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Axe Handle"
-msgstr "紫衫木斧柄"
+msgstr "紫杉木斧柄"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -56917,7 +56890,7 @@ msgstr "枫木镐柄"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Pickaxe Handle"
-msgstr "紫衫木镐柄"
+msgstr "紫杉木镐柄"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -57027,7 +57000,7 @@ msgstr "枫木钓竿"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Yew Fishing Pole"
-msgstr "紫衫木钓竿"
+msgstr "紫杉木钓竿"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -62168,6 +62141,12 @@ msgstr ""
 msgid "Magic Elements"
 msgstr "魔法元素"
 
+#. TRANSLATORS: combat tutorial TabContainer tab title
+#. 0.11.8-alpha fix: tab title is "Magic & Elements"; official extract only has body heading "Magic Elements"
+#: Tutorials/combat_tutorial.tscn
+msgid "Magic & Elements"
+msgstr "魔法元素"
+
 #: Tutorials/combat_tutorial.tscn
 msgid ""
 "[color=#FFD16D]Magic Weapons[/color] have [color=#FFD16D]Elements[/color] "
@@ -63481,7 +63460,7 @@ msgstr "最近进展"
 
 #: Components/MasteryGuild/mastery_guild_tasks_container.tscn
 msgid "No recent Progress"
-msgstr "无最近进展"
+msgstr "暂无近期进展"
 
 #: Components/Prayers/prayer_context_menu.tscn
 msgid "Deselect"
@@ -72372,11 +72351,11 @@ msgstr "按百分比调整产品的基础数量"
 
 #: InfoLabels/ModifierStatView.cs.uid
 msgid "Output Quantity (Flat)"
-msgstr "产品数量（固定值）"
+msgstr "产出数量（固定值）"
 
 #: InfoLabels/ModifierStatView.cs.uid
 msgid "Adjustment to the output quantity (Cannot be doubled)"
-msgstr "以固定数值调整产品数量（调整的部分不参与产出翻倍）"
+msgstr "以固定数值调整产出数量（调整的部分不参与产出翻倍）"
 
 #: InfoTables/GrantsTechniqueXpRow.cs.uid
 msgid "[b][color=green]+{0:N0}[/color] {1.DisplayName} Technique XP[/b]"
@@ -72447,7 +72426,7 @@ msgstr "正在加载游戏界面……"
 
 #: Main.MainMenuState.cs.uid
 msgid "Error Loading Save Files"
-msgstr "读取存档文件错误"
+msgstr "加载存档文件时出错"
 
 #: MainMenu/NewsPanel.cs.uid
 msgid "Not Logged In"
@@ -73216,8 +73195,8 @@ msgstr[1] "鲜血长袍"
 msgctxt "PluralName"
 msgid "Drowned Robes"
 msgid_plural "Drowned Robes"
-msgstr[0] "沉沦长袍"
-msgstr[1] "沉沦长袍"
+msgstr[0] "溺亡长袍"
+msgstr[1] "溺亡长袍"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -73258,14 +73237,6 @@ msgid "Ivory Athanaeum Bottoms"
 msgid_plural "Ivory Athanaeum Bottoms"
 msgstr[0] "象牙藏书院下装"
 msgstr[1] "象牙藏书院下装"
-
-#. TRANSLATORS: Item.DisplayName
-#: Data/Packages/MelvorBase.json
-msgctxt "PluralName"
-msgid "Silt Mass Robe"
-msgid_plural "Silt Mass Robe"
-msgstr[0] "粉砂团块长袍"
-msgstr[1] "粉砂团块长袍"
 
 #. TRANSLATORS: AstrologyObservationEvent.Observation
 #: Data/Packages/MelvorBase.json
@@ -74834,7 +74805,7 @@ msgstr "桃花心木"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Yew Logs"
-msgstr "紫衫木"
+msgstr "紫杉木"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -75514,12 +75485,12 @@ msgstr "桃花心木种子"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Yew Tree Seed"
-msgstr "紫衫树种子"
+msgstr "紫杉树种子"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Yew Tree Seeds"
-msgstr "紫衫树种子"
+msgstr "紫杉树种子"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -75564,7 +75535,7 @@ msgstr "枫木弓"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Yew Bows"
-msgstr "紫衫木弓"
+msgstr "紫杉木弓"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -75899,7 +75870,7 @@ msgstr "枫木回旋镖"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Yew Boomerangs"
-msgstr "紫衫木回旋镖"
+msgstr "紫杉木回旋镖"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -77739,7 +77710,7 @@ msgstr "加固圈套陷阱"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Snares"
-msgstr "强化圈套陷阱"
+msgstr "坚固圈套陷阱"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -77749,12 +77720,12 @@ msgstr "基础小型捕鸟用具"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Small Bird Catchers"
-msgstr "强化小型捕鸟用具"
+msgstr "加固小型捕鸟用具"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Small Bird Catchers"
-msgstr "加固小型捕鸟用具"
+msgstr "坚固小型捕鸟用具"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -77874,7 +77845,7 @@ msgstr "贝尔拉结晶"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Gar Torag Core"
-msgstr "加拉·托拉格核心"
+msgstr "加尔·托拉格核心"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -77884,7 +77855,7 @@ msgstr "芬·托拉格核心"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Cul Torag Core"
-msgstr "库·托拉格核心"
+msgstr "库尔·托拉格核心"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -77894,12 +77865,12 @@ msgstr "基础捕蝶套组"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Butterfly Kit"
-msgstr "强化捕蝶套组"
+msgstr "加固捕蝶套组"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Fortified Butterfly Kit"
-msgstr "加固捕蝶套组"
+msgstr "坚固捕蝶套组"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78124,7 +78095,7 @@ msgstr "远古狮鹫战利品（收藏品）"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Alpha Gar Torag Trophy (c)"
-msgstr "加拉·托拉格首领战利品（收藏品）"
+msgstr "加尔·托拉格首领战利品（收藏品）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78134,7 +78105,7 @@ msgstr "芬·托拉格首领战利品（收藏品）"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Alpha Cul Torag Trophy (c)"
-msgstr "库·托拉格首领战利品（收藏品）"
+msgstr "库尔·托拉格首领战利品（收藏品）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78484,7 +78455,7 @@ msgstr "鲜血收割镰刀"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Scorpion Sting Mallet"
-msgstr "蝎尾蛰刺大锤"
+msgstr "蝎尾螫刺大锤"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78494,7 +78465,7 @@ msgstr "黑暗深渊大锤"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Defender"
-msgstr "沉沦护身匕首"
+msgstr "溺亡护身匕首"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78629,7 +78600,7 @@ msgstr "鲜血靴"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Helmet"
-msgstr "沉沦头盔"
+msgstr "溺亡头盔"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78639,17 +78610,17 @@ msgstr "母巢帽"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Platebody"
-msgstr "沉沦胸甲"
+msgstr "溺亡胸甲"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Platelegs"
-msgstr "沉沦胫甲"
+msgstr "溺亡胫甲"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Boots"
-msgstr "沉沦靴"
+msgstr "溺亡靴"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78709,17 +78680,17 @@ msgstr "鲜血之心手套"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Hat"
-msgstr "沉沦帽"
+msgstr "溺亡帽"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Robes"
-msgstr "沉沦长袍"
+msgstr "溺亡长袍"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Bottoms"
-msgstr "沉沦下装"
+msgstr "溺亡下装"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78799,22 +78770,22 @@ msgstr "鲜血长裤"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Vambraces"
-msgstr "沉沦护腕"
+msgstr "溺亡护腕"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Cowl"
-msgstr "沉沦兜帽"
+msgstr "溺亡兜帽"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Body"
-msgstr "沉沦背心"
+msgstr "溺亡背心"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Chaps"
-msgstr "沉沦长裤"
+msgstr "溺亡长裤"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78974,7 +78945,7 @@ msgstr "心灵汲取饰章"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Orb"
-msgstr "沉没之球"
+msgstr "溺亡之球"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -80239,22 +80210,22 @@ msgstr "金块"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Stoner's Pickaxe (Damaged)"
-msgstr "石匠镐头（已损坏）"
+msgstr "石匠镐（已损坏）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Stoner's Pickaxe"
-msgstr "石匠镐头"
+msgstr "石匠镐"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Essence Imbued Pickaxe (Damaged)"
-msgstr "精华灌注镐头（已损坏）"
+msgstr "精华灌注镐（已损坏）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Infernal Pickaxe (Damaged)"
-msgstr "地狱镐头（已损坏）"
+msgstr "地狱镐（已损坏）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -80454,12 +80425,12 @@ msgstr "沙漠香料罐"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Sand Drake Scale"
-msgstr "沙龙蜥鳞片"
+msgstr "沙漠龙蜥鳞片"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Sand Drake Scales"
-msgstr "沙龙蜥鳞片"
+msgstr "沙漠龙蜥鳞片"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81069,7 +81040,7 @@ msgstr "镀金优雅背心"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Gilded Graceful Pants"
-msgstr "镀金裤子"
+msgstr "镀金优雅裤子"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81224,7 +81195,7 @@ msgstr "红色星光蛋白石（收藏品）"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Gemstone Pickaxe (Damaged)"
-msgstr "宝石镐头（已损坏）"
+msgstr "宝石镐（已损坏）"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81354,7 +81325,7 @@ msgstr "钢制岩锚"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Woodcutter's Axes"
-msgstr "强化木匠斧"
+msgstr "加固木匠斧"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81519,7 +81490,7 @@ msgstr "温暖背心"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Ropes"
-msgstr "强化绳索"
+msgstr "加固绳索"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81994,7 +81965,7 @@ msgstr "鲜血长袍"
 #. TRANSLATORS: AutoTranslate fallback for Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Drowned Robe"
-msgstr "沉沦长袍"
+msgstr "溺亡长袍"
 
 #. TRANSLATORS: AutoTranslate fallback for Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -82066,7 +82037,7 @@ msgstr ""
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
 msgid "Unlocks an extra Toolbelt Slot for this Skill"
-msgstr "为此技能解锁一个额外的工具栏位"
+msgstr "为此技能解锁一个额外的工具带栏位"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -82093,8 +82064,8 @@ msgid ""
 "Unlocks an extra Toolbelt Slot for this Skill\n"
 "Unlocks Tan's Tanning Emporium in the Shop (Crafting)"
 msgstr ""
-"为该技能解锁额外的工具栏位\n"
-"在商店（制造）解锁塔恩的鞣制中心"
+"为该技能解锁额外的工具带栏位\n"
+"在商店（制造）解锁坦恩制革商行"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -82117,7 +82088,7 @@ msgid ""
 "Unlocks an extra Toolbelt Slot for this Skill\n"
 "Coming Soon - Unlocks Potion Purifier"
 msgstr ""
-"为该技能解锁额外的工具栏位\n"
+"为该技能解锁额外的工具带栏位\n"
 "即将推出 - 解锁药水精炼台"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
@@ -90711,13 +90682,13 @@ msgstr "清除当前"
 #. live string from official EA build 26886380 (not in official locale extract)
 #: Data/Packages/MelvorBase.json
 msgid "Combat Charms"
-msgstr "战斗护符"
+msgstr "战斗护身符"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #. live string from official EA build 26886380 (not in official locale extract)
 #: Data/Packages/MelvorBase.json
 msgid "Agility Cheat Sheets"
-msgstr "灵巧速查表"
+msgstr "灵巧速查指南"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #. live string from official EA build 26886380 (not in official locale extract)
@@ -90791,47 +90762,111 @@ msgstr "将此装备于采矿技能以开采坠星"
 msgid "Equip this in Mining to mine Golden Fallen Stars"
 msgstr "将此装备于采矿技能以开采黄金坠星"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: scene AutoTranslate label
+#. 0.11.8-alpha fix: long-standing string not in official locale extract
+#: Components/MasteryGuild/mastery_guild_menu.tscn
 msgid "Select Guild"
 msgstr "选择公会"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: scene AutoTranslate label
+#. 0.11.8-alpha fix: long-standing string not in official locale extract
+#: Components/MasteryGuild/mastery_guild_category_select.tscn
 msgid "Task Categories"
 msgstr "任务类别"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Settings UI
+#. 0.11.8-alpha string not in official locale extract
+#: Entities/Astrology/constellation_select_view.tscn
 msgid "Show Star Minimaps"
 msgstr "显示星座小地图"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Settings UI
+#. 0.11.8-alpha string not in official locale extract
+#: Settings/interface_settings_view.tscn
 msgid "Shop Category Order"
 msgstr "商店类别排序"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Settings UI description
+#. 0.11.8-alpha string not in official locale extract
+#: Settings/interface_settings_view.tscn
 msgid "Order skill categories in the Shop by the default skill order, or alphabetically"
 msgstr "商店中的技能类别可按默认技能顺序或按字母顺序排列"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: likely Shop Category Order dropdown option
+#. 0.11.8-alpha string from game assembly; not in official locale extract
 msgid "Alphabetical"
 msgstr "字母顺序"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Item.Description (CarefulExtractorGloves)
+#. 0.11.8-alpha string not in official locale extract
+#: Data/Packages/MelvorBase.json
 msgid "Dropped by the Bog Bloomer"
 msgstr "由沼泽花妖掉落"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Item.Description (HobforgeGloves)
+#. 0.11.8-alpha string not in official locale extract
+#: Data/Packages/MelvorBase.json
 msgid "Found inside the Hobgolbin Chest"
 msgstr "可在大哥布林宝箱中找到"
 
-#. 0.11.8 string from MelvorBase.json display names or scene/UI labels
-#. (official Locale/en_GB.po was not re-exported for this version)
+#. TRANSLATORS: Item.Description (AbyssalFragment)
+#. 0.11.8-alpha string not in official locale extract
+#: Data/Packages/MelvorBase.json
 msgid "Found inside the Harvest Farm Chest"
 msgstr "可在丰收农场宝箱中找到"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss"
+msgstr "点击以清除"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "Click to dismiss all"
+msgstr "点击以清除全部"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} + Click to dismiss all"
+msgstr "{0} + 点击以清除全部"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "+{0} more"
+msgid_plural "+{0} more"
+msgstr[0] "+{0}个"
+msgstr[1] "+{0}个"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} completed"
+msgid_plural "{0} completed"
+msgstr[0] "{0}个已完成"
+msgstr[1] "{0}个已完成"
+
+#. live string from current game DLL (official locale extract is older)
+#: Notifications/BaseMasteryGuildTaskNotification.cs.uid
+msgid "{0} in progress"
+msgid_plural "{0} in progress"
+msgstr[0] "{0}个进行中"
+msgstr[1] "{0}个进行中"
+#. TRANSLATORS: AgilityLocation.Description
+#: Data/Packages/MelvorBase.json
+msgid "Tough courses with speed-based rewards."
+msgstr "带有速度奖励的高难度路线。"
+
+#: Scenes/AccountLink/account_link_form_view.tscn
+msgid "Steam Account Already Linked"
+msgstr "Steam 账号已绑定"
+
+#: Scenes/AccountLink/account_link_form_view.tscn
+msgid "Your Steam account can only be linked to one account."
+msgstr "你的 Steam 账号只能绑定到一个账号。"
+
+#: Scenes/Onboarding/onboarding_tasks_container.tscn
+msgid "Onboarding Tasks"
+msgstr "新手任务"
+
+#: Scenes/Bank/bank_inventory_component_view.tscn
+msgid "Sorting Type: Default."
+msgstr "排序方式：默认。"

@@ -51,6 +51,46 @@ const PHRASES := {
 	"less than ": "不到 ",
 }
 
+# 灵巧障碍卡片右上角状态。C# UpdateObstacleStatus 用 Status.Clear(); Status.AppendText(bbcode)
+# 写死英文，不经过翻译系统。append_text 不更新 text，_check 走 built 路径，
+# s = get_parsed_text() 得到纯文本 Waiting / Success 等。
+# 官方只在 Bind 与 StatusChanged 时调用（非每帧），BBCode 与下表键一致。
+# 但写回中文后若 _last 误存滞后的英文 get_parsed_text，下帧 s == _last 会跳过，英文锁死；
+# 且 _sets>=2 才进 _hot 时，状态一更新可能要等冷队列才换回中文。
+# 命中本表后立刻进 _hot，_last 用译文去标签后的中文纯文本。
+# po 已有 msgid "Waiting" →「等待中」（捏窃配方界面），这里必须在 _tr 之前拦截，
+# 灵巧用「等待」。不要改那条 po，也不要新增通用 msgid "Success" / "Failed"。
+# 键同时覆盖 BBCode 原串和纯文本；值一律是带原始加粗/颜色的译文，built 写回才不会丢掉样式。
+const AGILITY_OBSTACLE_STATUS := {
+	"[b]Waiting[/b]": "[b]等待[/b]",
+	"Waiting": "[b]等待[/b]",
+	"[b][color=aqua]Attempting[/color][/b]": "[b][color=aqua]尝试中[/color][/b]",
+	"Attempting": "[b][color=aqua]尝试中[/color][/b]",
+	"[b][color=green]Success[/color][/b]": "[b][color=green]成功[/color][/b]",
+	"Success": "[b][color=green]成功[/color][/b]",
+	"[b][color=orange_red]Failed[/color][/b]": "[b][color=orange_red]失败[/color][/b]",
+	"Failed": "[b][color=orange_red]失败[/color][/b]",
+	"[b][color=grey]Yeeted[/color][/b]": "[b][color=grey]已捷径[/color][/b]",
+	"Yeeted": "[b][color=grey]已捷径[/color][/b]",
+	"[b][color=orange]Skipped[/color][/b]": "[b][color=orange]跳过[/color][/b]",
+	"Skipped": "[b][color=orange]跳过[/color][/b]",
+	"Status: No idea I think it broke": "状态异常",
+}
+
+# 狩猎日志页 JournalTabBar 的三个子分类标签。写在 hunting_journal_view.tscn
+# 的 tab_0/title、tab_1/title、tab_2/title，官方 po 未收录（抽取不到 TabBar 标题），
+# TabBar 也没有 .text，现有 Label / RichTextLabel / Button 扫描管不到。
+# 只改节点名为 JournalTabBar 的标题，避免误伤其他界面里单独出现的 Journal / Collectables。
+# 不往 po 里加这些过于宽泛的 msgid。
+# 「Rare Species」沿用包内已有译名「稀有品种」（如「已发现品种：」「稀有品种捕获数量」），不用「稀有物种」。
+# 「Collectables」与物品后缀「（收藏品）」、以及「已发现收藏品：」一致。
+# 「Journal」译作「日志」，以免和顶栏已译的「狩猎日志」重复。
+const HUNTING_JOURNAL_TAB_TITLES := {
+	"Journal": "日志",
+	"Rare Species": "稀有品种",
+	"Collectables": "收藏品",
+}
+
 const PRAYER_BASE_COSTS := {
 	"Guard": 1,
 	"守卫": 1,
@@ -155,6 +195,8 @@ var _last := {}       # instance_id -> 上次看到（或写入）的文字
 var _orig := {}       # instance_id -> 被改写前的英文，切回英文时还原用
 var _popups := {}     # 弹出菜单 instance_id -> PopupMenu
 var _popup_orig := {} # 弹出菜单 instance_id -> {选项索引: 英文}
+var _journal_tabs := {}      # instance_id -> JournalTabBar
+var _journal_tab_orig := {}  # instance_id -> {标签索引: 英文}
 var _active := false  # 目前游戏语言是不是简体中文
 var _cache := {}      # 原文 -> 替换结果
 var _seen := {}
@@ -235,6 +277,7 @@ func _process(_delta: float) -> void:
 	if not _active:
 		return
 	_refresh_popups()
+	_refresh_journal_tabs()
 	if DEBUG:
 		_refresh_timed()
 	else:
@@ -273,8 +316,15 @@ func _restore_all() -> void:
 			for i in _popup_orig[pid]:
 				if i < p.item_count:
 					p.set_item_text(i, _popup_orig[pid][i])
+	for jid in _journal_tab_orig.keys():
+		var bar = instance_from_id(jid)
+		if bar is TabBar:
+			for i in _journal_tab_orig[jid]:
+				if i < bar.tab_count:
+					bar.set_tab_title(i, _journal_tab_orig[jid][i])
 	_orig.clear()
 	_popup_orig.clear()
+	_journal_tab_orig.clear()
 	_last.clear()
 	_prayer_retry.clear()
 	_hot.clear()
@@ -309,6 +359,10 @@ func _track(n: Node) -> void:
 	elif n is PopupMenu:
 		# 弹出菜单的选项不是文字控件（例如左下角的追踪时段「1 hour」），打开时才翻译
 		_popups[n.get_instance_id()] = n
+	elif n is TabBar and String(n.name) == "JournalTabBar":
+		_journal_tabs[n.get_instance_id()] = n
+		if _active:
+			_translate_journal_tabbar(n)
 
 # 游戏可能在打开菜单的同时才填入选项，所以每帧检查开着的菜单（数量很少）
 func _refresh_popups() -> void:
@@ -334,6 +388,29 @@ func _translate_popup(p: PopupMenu) -> void:
 			p.set_item_text(i, t)
 	if not orig.is_empty():
 		_popup_orig[id] = orig
+
+# 狩猎日志分类标签：只处理 JournalTabBar，按完整标题精确替换。
+func _refresh_journal_tabs() -> void:
+	for id in _journal_tabs.keys():
+		var bar = _journal_tabs[id]
+		if not is_instance_valid(bar):
+			_journal_tabs.erase(id)
+			_journal_tab_orig.erase(id)
+		else:
+			_translate_journal_tabbar(bar)
+
+func _translate_journal_tabbar(bar: TabBar) -> void:
+	var id := bar.get_instance_id()
+	var orig: Dictionary = _journal_tab_orig.get(id, {})
+	for i in bar.tab_count:
+		var s := bar.get_tab_title(i)
+		if not HUNTING_JOURNAL_TAB_TITLES.has(s):
+			continue
+		if not orig.has(i):
+			orig[i] = s
+		bar.set_tab_title(i, String(HUNTING_JOURNAL_TAB_TITLES[s]))
+	if not orig.is_empty():
+		_journal_tab_orig[id] = orig
 
 func _on_tracked_exiting(id: int) -> void:
 	_forget_node(id)
@@ -469,6 +546,20 @@ func _fix_prayer_base_cost(n: RichTextLabel) -> bool:
 # 检查单个控件：语言按钮 / 祝祭 / 取文本 / 查表翻译 / 物品行 / 鸡语境 / 写回。
 
 # 检查并替换一个控件的文字；控件已被释放时回传 false
+# 灵巧障碍 Status：精确匹配整串（含 BBCode 或 get_parsed_text 纯文本）。
+# 纯文本只在 RichTextLabel 的 built 路径（或节点名就是 Status）生效，
+# 避免把捏窃界面的 "Waiting" 改成「等待」，也不把「Success Chance」等长句误换。
+func _agility_obstacle_status(n: Node, s: String, built: bool) -> String:
+	var key := s.strip_edges()
+	if not AGILITY_OBSTACLE_STATUS.has(key):
+		return ""
+	if "[" in key:
+		return String(AGILITY_OBSTACLE_STATUS[key])
+	if n is RichTextLabel and (built or String(n.name) == "Status"):
+		return String(AGILITY_OBSTACLE_STATUS[key])
+	return ""
+
+
 func _check(id: int) -> bool:
 	var n = _nodes.get(id)
 	if n == null or not is_instance_valid(n):
@@ -491,6 +582,18 @@ func _check(id: int) -> bool:
 		return true
 	# 先比对文字（便宜），有变才检查是否可见；隐藏的控件等显示出来再处理
 	if not built and not n.is_visible_in_tree():
+		return true
+	var agility := _agility_obstacle_status(n, s, built)
+	if agility != "":
+		_debug_log_text(n, s, agility, built)
+		_commit_text(n, id, s, agility, built)
+		# C# Bind / StatusChanged 会再次 Clear+AppendText 英文；命中障碍状态表后立刻进 _hot，
+		# 同帧（process_priority 在游戏之后）换回中文，不要等 _sets>=2。
+		_hot[id] = true
+		# append_text 后 get_parsed_text 可能仍滞后返回英文；若写入 _last，下帧 s == _last
+		# 会直接 return，状态永久停在英文。_last 用译文去标签后的中文纯文本。
+		var expected: String = _plain_key(agility)
+		_last[id] = expected if expected != "" else agility
 		return true
 	var t := _lookup_or_convert(n, s, built)
 	var item: Dictionary = _apply_item_lines(s, t, built)
@@ -567,13 +670,15 @@ func _commit_text(n: Node, id: int, s: String, t: String, built: bool) -> String
 		if built:
 			n.clear()
 			n.append_text(t)
-			# append_text 不更新 text 属性；必须显式标注类型，4.7 无法对 get_parsed_text() 做 := 推断
+			# append_text 不更新 text 属性；必须显式标注类型，4.7 无法对 get_parsed_text() 做 := 推断。
+			# 灵巧障碍状态的 _last 在 _check 里改用译文去标签结果，不依赖这里可能滞后的 parsed。
 			var parsed: String = n.get_parsed_text()
 			if parsed != "":
 				t = parsed
 		else:
 			n.text = t
-		# 改写过又被游戏改回去，代表它会一直更新，之后每帧检查
+		# 改写过又被游戏改回去，代表它会一直更新，之后每帧检查。
+		# 灵巧 Status 在 _check 命中表时已立刻进 _hot，不依赖这里的 _sets>=2。
 		var c: int = _sets.get(id, 0) + 1
 		_sets[id] = c
 		if c >= 2:
@@ -803,8 +908,13 @@ func _replace_animal_chicken_name(s: String) -> String:
 		i = j + 2
 	return out
 
+func _fix_water_element(s: String) -> String:
+	if not ("水域" in s):
+		return s
+	return s.replace("水域元素", "流水元素").replace("来自水域的", "来自流水的").replace("魔法咒语水域", "魔法咒语流水")
+
 func _polish(s: String) -> String:
-	return _apply_units(_apply_item_qty(s))
+	return _fix_water_element(_apply_units(_apply_item_qty(s)))
 
 # 畜牧动物详情会把英文物品名填进「{1} x {2}」里，整段对不上翻译，也不能整段重写（会丢掉 [img] 图标）。
 # 只替换物品名，图标、「 x 」、数量和后面的加成说明都保留。
