@@ -5527,7 +5527,7 @@ msgstr "钢制岩锚"
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Woodcutter's Axe"
-msgstr "加固木匠斧"
+msgstr "加固伐木斧"
 
 #. TRANSLATORS: ArtisanRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8553,32 +8553,32 @@ msgstr "草药学等级7"
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 2"
-msgstr "兽工造物等级2"
+msgstr "兽匠等级2"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 3"
-msgstr "兽工造物等级3"
+msgstr "兽匠等级3"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 4"
-msgstr "兽工造物等级4"
+msgstr "兽匠等级4"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 5"
-msgstr "兽工造物等级5"
+msgstr "兽匠等级5"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 6"
-msgstr "兽工造物等级6"
+msgstr "兽匠等级6"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Rank 7"
-msgstr "兽工造物等级7"
+msgstr "兽匠等级7"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9118,7 +9118,7 @@ msgstr "野兽盔甲"
 #. TRANSLATORS: RecipeCategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beast Crafts"
-msgstr "兽工造物"
+msgstr "野兽造物"
 
 #. TRANSLATORS: RecipeCategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9271,32 +9271,32 @@ msgstr "伐木新手"
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Apprentice Woodcutter"
-msgstr "木匠学徒"
+msgstr "伐木工学徒"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Journeyman Woodcutter"
-msgstr "出师木匠"
+msgstr "出师伐木工"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Skilled Woodcutter"
-msgstr "熟练木匠"
+msgstr "熟练伐木工"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Veteran Woodcutter"
-msgstr "木匠老手"
+msgstr "伐木工老手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Prime Woodcutter"
-msgstr "首席木匠首席"
+msgstr "首席伐木工"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Expert Woodcutter"
-msgstr "木匠专家"
+msgstr "伐木工专家"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9306,32 +9306,32 @@ msgstr "钓鱼新手"
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Apprentice Angler"
-msgstr "钓鱼者学徒"
+msgstr "钓手学徒"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Journeyman Angler"
-msgstr "出师钓鱼者"
+msgstr "出师钓手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Skilled Angler"
-msgstr "熟练钓鱼者"
+msgstr "熟练钓手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Veteran Angler"
-msgstr "钓鱼者老手"
+msgstr "钓手老手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Prime Angler"
-msgstr "首席钓鱼者"
+msgstr "首席钓手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Expert Angler"
-msgstr "钓鱼者专家"
+msgstr "钓手专家"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9757,37 +9757,37 @@ msgstr "草药师专家"
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Initiate"
-msgstr "兽工造物新手"
+msgstr "兽匠新手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Apprentice Beastcrafter"
-msgstr "兽御师学徒"
+msgstr "兽匠学徒"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Journeyman Beastcrafter"
-msgstr "出师兽御师"
+msgstr "出师兽匠"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Skilled Beastcrafter"
-msgstr "熟练兽御师"
+msgstr "熟练兽匠"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Veteran Beastcrafter"
-msgstr "兽御师老手"
+msgstr "兽匠老手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Prime Beastcrafter"
-msgstr "首席兽御师"
+msgstr "首席兽匠"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Expert Beastcrafter"
-msgstr "兽御师专家"
+msgstr "兽匠专家"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -9797,32 +9797,32 @@ msgstr "灵巧新手"
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Apprentice Runner"
-msgstr "信使学徒"
+msgstr "跑者学徒"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Journeyman Runner"
-msgstr "出师信使"
+msgstr "出师跑者"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Skilled Runner"
-msgstr "熟练信使"
+msgstr "熟练跑者"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Veteran Runner"
-msgstr "信使老手"
+msgstr "跑者老手"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Prime Runner"
-msgstr "首席信使"
+msgstr "首席跑者"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Expert Runner"
-msgstr "信使专家"
+msgstr "跑者专家"
 
 #. TRANSLATORS: MasteryGuildRank.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -10642,8 +10642,8 @@ msgstr[1] "狩猎极光"
 msgctxt "PluralName"
 msgid "Beastcrafting Aurora"
 msgid_plural "Beastcrafting Auroras"
-msgstr[0] "兽工造物极光"
-msgstr[1] "兽工造物极光"
+msgstr[0] "兽匠极光"
+msgstr[1] "兽匠极光"
 
 #. TRANSLATORS: RareBonusesEvent.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -11342,37 +11342,37 @@ msgstr "狩猎斗篷"
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Helmet"
-msgstr "兽工造物头盔"
+msgstr "兽匠头盔"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Torso"
-msgstr "兽工造物上衣"
+msgstr "兽匠上衣"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Legs"
-msgstr "兽工造物护腿"
+msgstr "兽匠护腿"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Boots"
-msgstr "兽工造物靴"
+msgstr "兽匠靴"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Gloves"
-msgstr "兽工造物手套"
+msgstr "兽匠手套"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Tool"
-msgstr "兽工造物工具"
+msgstr "兽匠工具"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
@@ -11380,23 +11380,23 @@ msgstr "兽工造物工具"
 #. HerblorePotionGroup.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Potion"
-msgstr "兽工造物药水"
+msgstr "兽匠药水"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Utility 1"
-msgstr "兽工造物道具1"
+msgstr "兽匠道具1"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Utility 2"
-msgstr "兽工造物道具2"
+msgstr "兽匠道具2"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Cape"
-msgstr "兽工造物斗篷"
+msgstr "兽匠斗篷"
 
 #. TRANSLATORS: ToolbeltSlot.DisplayName
 #. ToolbeltSlotType.DisplayName
@@ -11853,7 +11853,7 @@ msgstr "狩猎道具"
 #. TRANSLATORS: ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Utility"
-msgstr "兽工造物道具"
+msgstr "兽匠道具"
 
 #. TRANSLATORS: ToolbeltSlotType.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19340,8 +19340,8 @@ msgstr[1] "弓匠臂甲"
 msgctxt "PluralName"
 msgid "Woodcutters Gloves"
 msgid_plural "Woodcutters Gloves"
-msgstr[0] "木匠手套"
-msgstr[1] "木匠手套"
+msgstr[0] "伐木工手套"
+msgstr[1] "伐木工手套"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -19908,24 +19908,24 @@ msgstr[1] "草药学药水P2-B"
 msgctxt "PluralName"
 msgid "Beastcrafting Potion P1-A"
 msgid_plural "Beastcrafting Potion P1-A"
-msgstr[0] "兽工造物药水P1-A"
-msgstr[1] "兽工造物药水P1-A"
+msgstr[0] "兽匠药水P1-A"
+msgstr[1] "兽匠药水P1-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Beastcrafting Potion P2-A"
 msgid_plural "Beastcrafting Potion P2-A"
-msgstr[0] "兽工造物药水P2-A"
-msgstr[1] "兽工造物药水P2-A"
+msgstr[0] "兽匠药水P2-A"
+msgstr[1] "兽匠药水P2-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Beastcrafting Potion P2-B"
 msgid_plural "Beastcrafting Potion P2-B"
-msgstr[0] "兽工造物药水P2-B"
-msgstr[1] "兽工造物药水P2-B"
+msgstr[0] "兽匠药水P2-B"
+msgstr[1] "兽匠药水P2-B"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -20300,24 +20300,24 @@ msgstr[1] "超级草药学药水P2-B"
 msgctxt "PluralName"
 msgid "Super Beastcrafting Potion P1-A"
 msgid_plural "Super Beastcrafting Potion P1-A"
-msgstr[0] "超级兽工造物药水P1-A"
-msgstr[1] "超级兽工造物药水P1-A"
+msgstr[0] "超级兽匠药水P1-A"
+msgstr[1] "超级兽匠药水P1-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Super Beastcrafting Potion P2-A"
 msgid_plural "Super Beastcrafting Potion P2-A"
-msgstr[0] "超级兽工造物药水P2-A"
-msgstr[1] "超级兽工造物药水P2-A"
+msgstr[0] "超级兽匠药水P2-A"
+msgstr[1] "超级兽匠药水P2-A"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Super Beastcrafting Potion P2-B"
 msgid_plural "Super Beastcrafting Potion P2-B"
-msgstr[0] "超级兽工造物药水P2-B"
-msgstr[1] "超级兽工造物药水P2-B"
+msgstr[0] "超级兽匠药水P2-B"
+msgstr[1] "超级兽匠药水P2-B"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -22185,8 +22185,8 @@ msgstr[1] "珠宝项链"
 msgctxt "PluralName"
 msgid "Beastcrafters Knife"
 msgid_plural "Beastcrafters Knife"
-msgstr[0] "兽御师小刀"
-msgstr[1] "兽御师小刀"
+msgstr[0] "兽匠小刀"
+msgstr[1] "兽匠小刀"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24086,16 +24086,16 @@ msgstr[1] "符文锻造手套II"
 msgctxt "PluralName"
 msgid "Beastcrafting Gloves I"
 msgid_plural "Beastcrafting Gloves I"
-msgstr[0] "兽工造物手套I"
-msgstr[1] "兽工造物手套I"
+msgstr[0] "兽匠手套I"
+msgstr[1] "兽匠手套I"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
 msgctxt "PluralName"
 msgid "Beastcrafting Gloves II"
 msgid_plural "Beastcrafting Gloves II"
-msgstr[0] "兽工造物手套II"
-msgstr[1] "兽工造物手套II"
+msgstr[0] "兽匠手套II"
+msgstr[1] "兽匠手套II"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -26101,8 +26101,8 @@ msgstr[1] "钢制岩锚"
 msgctxt "PluralName"
 msgid "Reinforced Woodcutter's Axe"
 msgid_plural "Reinforced Woodcutter's Axes"
-msgstr[0] "加固木匠斧"
-msgstr[1] "加固木匠斧"
+msgstr[0] "加固伐木斧"
+msgstr[1] "加固伐木斧"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -27245,7 +27245,7 @@ msgstr "超级草药学药水"
 #. HerblorePotionGroup.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Super Beastcrafting Potion"
-msgstr "超级兽工造物药水"
+msgstr "超级兽匠药水"
 
 #. TRANSLATORS: RecipeSubcategory.DisplayName
 #. HerblorePotionGroup.DisplayName
@@ -29949,7 +29949,7 @@ msgid ""
 "Unlocks [color=#FFD16D]Astral Offerings[/color] toggle in Beastcrafting for "
 "Beast Weapons and Beast Armour, allowing you to offer your crafted Item in "
 "return for a potential gift."
-msgstr "解锁兽工造物站中野兽武器和野兽盔甲的[color=#FFD16D]星象祭品[/color]开关。开启后，你可以献上制作的物品，有机会获得一份回礼。"
+msgstr "解锁兽匠中野兽武器和野兽盔甲的[color=#FFD16D]星象祭品[/color]开关。开启后，你可以献上制作的物品，有机会获得一份回礼。"
 
 #. TRANSLATORS: AstrologyNode.Description
 #: Data/Packages/MelvorBase.json
@@ -30792,7 +30792,7 @@ msgstr "畜牧"
 #: GameMenus/Pages/legacy_skill_navigation_button.tscn
 #: Entities/Beastcrafting/BeastcraftingEntity.cs.uid
 msgid "Beastcrafting"
-msgstr "兽工造物"
+msgstr "兽匠"
 
 #. TRANSLATORS: BankTagCategory.DisplayName
 #. ShopNavigationOption.DisplayName
@@ -34262,17 +34262,17 @@ msgstr "草药学药水P2-B"
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Potion P1-A"
-msgstr "兽工造物药水P1-A"
+msgstr "兽匠药水P1-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Potion P2-A"
-msgstr "兽工造物药水P2-A"
+msgstr "兽匠药水P2-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Potion P2-B"
-msgstr "兽工造物药水P2-B"
+msgstr "兽匠药水P2-B"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -34502,17 +34502,17 @@ msgstr "超级草药学药水P2-B"
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Super Beastcrafting Potion P1-A"
-msgstr "超级兽工造物药水P1-A"
+msgstr "超级兽匠药水P1-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Super Beastcrafting Potion P2-A"
-msgstr "超级兽工造物药水P2-A"
+msgstr "超级兽匠药水P2-A"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Super Beastcrafting Potion P2-B"
-msgstr "超级兽工造物药水P2-B"
+msgstr "超级兽匠药水P2-B"
 
 #. TRANSLATORS: HerbloreRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -54400,7 +54400,7 @@ msgstr "草药学技能升级"
 #. TRANSLATORS: ShopCategory.Description
 #: Data/Packages/MelvorBase.json
 msgid "Upgrades for Beastcrafting"
-msgstr "兽工造物技能升级"
+msgstr "兽匠技能升级"
 
 #. TRANSLATORS: ShopCategory.Description
 #: Data/Packages/MelvorBase.json
@@ -56479,12 +56479,12 @@ msgstr "符文锻造手套II"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Gloves I"
-msgstr "兽工造物手套I"
+msgstr "兽匠手套I"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Gloves II"
-msgstr "兽工造物手套II"
+msgstr "兽匠手套II"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -56619,42 +56619,42 @@ msgstr "符文锻造站VIII"
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station I"
-msgstr "兽工造物站I"
+msgstr "兽匠站I"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station II"
-msgstr "兽工造物站II"
+msgstr "兽匠站II"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station III"
-msgstr "兽工造物站III"
+msgstr "兽匠站III"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station IV"
-msgstr "兽工造物站IV"
+msgstr "兽匠站IV"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station V"
-msgstr "兽工造物站V"
+msgstr "兽匠站V"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station VI"
-msgstr "兽工造物站VI"
+msgstr "兽匠站VI"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station VII"
-msgstr "兽工造物站VII"
+msgstr "兽匠站VII"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Station VIII"
-msgstr "兽工造物站VIII"
+msgstr "兽匠站VIII"
 
 #. TRANSLATORS: ShopPurchase.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -57732,7 +57732,7 @@ msgstr "强盗弓匠"
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Bandit Woodcutter"
-msgstr "强盗木匠"
+msgstr "强盗伐木工"
 
 #. TRANSLATORS: ThievingRecipe.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -62544,7 +62544,7 @@ msgid ""
 msgstr ""
 "狩猎是一项通过猎捕各种野生动物和野兽来获取奖励的技能。\n"
 "\n"
-"狩猎主要为[b]兽工造物[/b]提供材料，同时也能获得[b]草药种子[/b]、[b]骨头[/b]等其他物品"
+"狩猎主要为[b]兽匠[/b]提供材料，同时也能获得[b]草药种子[/b]、[b]骨头[/b]等其他物品"
 
 #: Tutorials/hunting_tutorial_old.tscn Tutorials/ranching_tutorial_old.tscn
 msgid "What do I do?"
@@ -74714,12 +74714,12 @@ msgstr "狩猎极光"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Aurora"
-msgstr "兽工造物极光"
+msgstr "兽匠极光"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Auroras"
-msgstr "兽工造物极光"
+msgstr "兽匠极光"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -78244,7 +78244,7 @@ msgstr "弓匠臂甲"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Woodcutters Gloves"
-msgstr "木匠手套"
+msgstr "伐木工手套"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -79674,7 +79674,7 @@ msgstr "珠宝项链"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafters Knife"
-msgstr "兽御师小刀"
+msgstr "兽匠小刀"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -81309,7 +81309,7 @@ msgstr "钢制岩锚"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Reinforced Woodcutter's Axes"
-msgstr "加固木匠斧"
+msgstr "加固伐木斧"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -82169,7 +82169,7 @@ msgid ""
 "Unlocks Astral Offerings toggle in Beastcrafting for Beast Weapons and "
 "Beast Armour, allowing you to offer your crafted Item in return for a "
 "potential gift."
-msgstr "解锁兽工造物站中野兽武器和野兽盔甲的星象祭品开关。开启后，你可以献上制作的物品，有机会获得一份回礼。"
+msgstr "解锁兽匠中野兽武器和野兽盔甲的星象祭品开关。开启后，你可以献上制作的物品，有机会获得一份回礼。"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -83057,7 +83057,7 @@ msgid ""
 msgstr ""
 "狩猎是一项通过猎捕各种野生动物和野兽来获取奖励的技能。\n"
 "\n"
-"狩猎主要为兽工造物提供材料，同时也能获得草药种子、骨头等其他物品"
+"狩猎主要为兽匠提供材料，同时也能获得草药种子、骨头等其他物品"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -90717,7 +90717,7 @@ msgstr "符文锻造装备"
 #. live string from official EA build 26886380 (not in official locale extract)
 #: Data/Packages/MelvorBase.json
 msgid "Beastcrafting Gear"
-msgstr "兽工造物装备"
+msgstr "兽匠装备"
 
 #. TRANSLATORS: ShopSubcategory.DisplayName
 #. live string from official EA build 26886380 (not in official locale extract)
