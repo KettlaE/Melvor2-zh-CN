@@ -8237,10 +8237,7 @@ msgstr "弓匠等级4"
 msgid ""
 "Unlocks [b]Finn's Fletching Factorium[/b] in the [img "
 "height=1.25em]res://Assets/Icons/Shop_64.png[/img] [b]Shop (Fletching)[/b]"
-msgstr ""
-"在[img "
-"height=1.25em]res://Assets/Icons/Shop_64.png[/img][b]商店（弓匠）[/b]解锁[b]芬恩的弓匠工坊["
-"/b]"
+msgstr "在[img height=1.25em]res://Assets/Icons/Shop_64.png[/img][b]商店（弓匠）[/b]解锁[b]芬恩弓匠工坊[/b]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8278,10 +8275,7 @@ msgid ""
 "[color=#E9DFC1]Unlocks [color=#FFD16D]Cedric's Crafting Counter[/color] in "
 "the [img height=1.25em]res://Assets/Icons/Shop_64.png[/img] Shop "
 "(Crafting)[/color]"
-msgstr ""
-"[color=#E9DFC1]在[img "
-"height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（制造）[/color]解锁[color=#FF"
-"D16D]塞德里克的制造台[/color]"
+msgstr "[color=#E9DFC1]在[img height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（制造）[/color]解锁[color=#FFD16D]塞德里克制造商铺[/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -8464,10 +8458,7 @@ msgid ""
 "[color=#E9DFC1]Unlocks [color=#FFD16D]Higrad's Hunting Hall[/color] in the "
 "[img height=1.25em]res://Assets/Icons/Shop_64.png[/img] Shop "
 "(Hunting)[/color]"
-msgstr ""
-"[color=#E9DFC1]在[img "
-"height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（狩猎）[/color]解锁[color=#FF"
-"D16D]海格拉德的狩猎庄园[/color]"
+msgstr "[color=#E9DFC1]在[img height=1.25em]res://Assets/Icons/Shop_64.png[/img]商店（狩猎）[/color]解锁[color=#FFD16D]希格拉德狩猎馆[/color]"
 
 #. TRANSLATORS: MasteryGuildBonus.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -24876,8 +24867,8 @@ msgstr[1] "塞迪尔小刀"
 msgctxt "PluralName"
 msgid "Ceedyr Cape"
 msgid_plural "Ceedyr Cape"
-msgstr[0] "赛迪尔斗篷"
-msgstr[1] "赛迪尔斗篷"
+msgstr[0] "塞迪尔斗篷"
+msgstr[1] "塞迪尔斗篷"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -25404,8 +25395,8 @@ msgstr[1] "战斗法师拳套"
 msgctxt "PluralName"
 msgid "Ceedyr Gloves"
 msgid_plural "Ceedyr Gloves"
-msgstr[0] "赛迪尔手套"
-msgstr[1] "赛迪尔手套"
+msgstr[0] "塞迪尔手套"
+msgstr[1] "塞迪尔手套"
 
 #. TRANSLATORS: Item.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -41206,7 +41197,7 @@ msgstr ""
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
 msgid "Jass, you sure about this?"
-msgstr "杰斯，你确定吗？"
+msgstr "杰丝，你确定吗？"
 
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
@@ -42234,7 +42225,7 @@ msgstr "金币还不够，是吧？"
 #. TRANSLATORS: Quest.Steps.CompletedDescription
 #: Data/Packages/MelvorBase.json
 msgid "Hopefully Gloob's contacts pull through."
-msgstr "希望格鲁比找的人靠得住。"
+msgstr "希望格鲁布找的人靠得住。"
 
 #. TRANSLATORS: Quest.Steps.Dialogue.DialogueText
 #: Data/Packages/MelvorBase.json
@@ -43583,17 +43574,13 @@ msgid ""
 "It wasn't much to go off of, but it's a start. The two of you finish your "
 "meals quickly and ready yourselves to head east."
 msgstr ""
-"在发完热气腾腾的食物后，你和[Companion "
-"Name]累得气喘吁吁。难民的情绪已经基本稳住了。每隔半小时左右，偶尔会有几个难民来要吃的。主厨让你们去休息，感谢你们的帮忙，叮嘱你们走之前先吃一口热乎"
-"的。\n"
+"在发完热气腾腾的食物后，你和[Companion Name]累得气喘吁吁。难民的情绪已经基本稳住了。每隔半小时左右，偶尔会有几个难民来要吃的。主厨让你们去休息，感谢你们的帮忙，叮嘱你们走之前先吃一口热乎的。\n"
 "\n"
-"你们俩正准备大吃一顿，刚才库伦的一名随从跑到你们面前，没说一句话，把一个封好的卷轴递给你。你接过卷轴。他行了一个礼，转身就回去了。\n"
+"你们俩正准备大吃一顿，刚才库罗的一名随从跑到你们面前，没说一句话，把一个封好的卷轴递给你。你接过卷轴。他行了一个礼，转身就回去了。\n"
 "\n"
-"在昏暗的夜色中，你打开卷轴，里面详细记录了几个月的观察情况。你读到守卫和武装队伍的冲突、获救的俘虏，还有对某个无名组织的几次突袭。最后，你找到了想要的内"
-"容。\n"
+"在昏暗的夜色中，你打开卷轴，里面详细记录了几个月的观察情况。你读到守卫和武装队伍的冲突、获救的俘虏，还有对某个无名组织的几次突袭。最后，你找到了想要的内容。\n"
 "\n"
-"你读到一条信息，说一次小冲突把平根的侦察员引向了遥远的北边，最后到了一座名叫清水镇的小镇附近。那些侦察员一路追击一群武装匪徒的车队，后来遇到了一场巨大的"
-"沙尘暴，他们不得不撤退。\n"
+"你读到一条信息，说一次小冲突把平根的侦察员引向了遥远的北边，最后到了一座名叫清水镇的小镇附近。那些侦察员一路追击一群武装匪徒的车队，后来遇到了一场巨大的沙尘暴，他们不得不撤退。\n"
 "\n"
 "虽然线索不多，但总算是个开始。你们俩迅速吃完饭，准备去东边。"
 
@@ -73132,10 +73119,7 @@ msgstr "魔法伤害加成"
 msgid ""
 "(COMING SOON) Unlocks [b]Finn's Fletching Factorium[/b] in the [img "
 "height=1.25em]res://Assets/Icons/Shop_64.png[/img] [b]Shop (Fletching)[/b]"
-msgstr ""
-"（即将推出）在[img "
-"height=1.25em]res://Assets/Icons/Shop_64.png[/img][b]商店（弓匠）[/b]解锁[b]芬恩的弓匠工坊["
-"/b]"
+msgstr "（即将推出）在[img height=1.25em]res://Assets/Icons/Shop_64.png[/img][b]商店（弓匠）[/b]解锁[b]芬恩弓匠工坊[/b]"
 
 #. TRANSLATORS: Item.Description
 #: Data/Packages/MelvorBase.json
@@ -80735,7 +80719,7 @@ msgstr "塞迪尔小刀"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Ceedyr Cape"
-msgstr "赛迪尔斗篷"
+msgstr "塞迪尔斗篷"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -80945,7 +80929,7 @@ msgstr "瓶中萤火虫（战斗）"
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
 msgid "Ceedyr Gloves"
-msgstr "赛迪尔手套"
+msgstr "塞迪尔手套"
 
 #. TRANSLATORS: AutoTranslate fallback for DisplayName.Singular (no msgctxt)
 #: Data/Packages/MelvorBase.json
@@ -82051,12 +82035,12 @@ msgstr ""
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
 msgid "(COMING SOON) Unlocks Finn's Fletching Factorium in the Shop (Fletching)"
-msgstr "（即将推出）在商店（弓匠）解锁芬恩的弓匠工坊"
+msgstr "（即将推出）在商店（弓匠）解锁芬恩弓匠工坊"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
 msgid "Unlocks Cedric's Crafting Counter in the Shop (Crafting)"
-msgstr "在商店（制造）解锁塞德里克的制造台"
+msgstr "在商店（制造）解锁塞德里克制造商铺"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -82080,7 +82064,7 @@ msgstr "配方基底现可从商店购买。"
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
 msgid "Unlocks Higrad's Hunting Hall in the Shop (Hunting)"
-msgstr "在商店（狩猎）解锁海格拉德的狩猎庄园"
+msgstr "在商店（狩猎）解锁希格拉德狩猎馆"
 
 #. TRANSLATORS: AutoTranslate fallback (BBCode stripped)
 #: Data/Packages/MelvorBase.json
@@ -86450,16 +86434,13 @@ msgid ""
 "It wasn't much to go off of, but it's a start. The two of you finish your "
 "meals quickly and ready yourselves to head east."
 msgstr ""
-"在发完热气腾腾的食物后，你和同伴累得气喘吁吁。难民的情绪已经基本稳住了。每隔半小时左右，偶尔会有几个难民来要吃的。主厨让你们去休息，感谢你们的帮忙，叮嘱"
-"你们走之前先吃一口热乎的。\n"
+"在发完热气腾腾的食物后，你和同伴累得气喘吁吁。难民的情绪已经基本稳住了。每隔半小时左右，偶尔会有几个难民来要吃的。主厨让你们去休息，感谢你们的帮忙，叮嘱你们走之前先吃一口热乎的。\n"
 "\n"
-"你们俩正准备大吃一顿，刚才库伦的一名随从跑到你们面前，没说一句话，把一个封好的卷轴递给你。你接过卷轴。他行了一个礼，转身就回去了。\n"
+"你们俩正准备大吃一顿，刚才库罗的一名随从跑到你们面前，没说一句话，把一个封好的卷轴递给你。你接过卷轴。他行了一个礼，转身就回去了。\n"
 "\n"
-"在昏暗的夜色中，你打开卷轴，里面详细记录了几个月的观察情况。你读到守卫和武装队伍的冲突、获救的俘虏，还有对某个无名组织的几次突袭。最后，你找到了想要的内"
-"容。\n"
+"在昏暗的夜色中，你打开卷轴，里面详细记录了几个月的观察情况。你读到守卫和武装队伍的冲突、获救的俘虏，还有对某个无名组织的几次突袭。最后，你找到了想要的内容。\n"
 "\n"
-"你读到一条信息，说一次小冲突把平根的侦察员引向了遥远的北边，最后到了一座名叫清水镇的小镇附近。那些侦察员一路追击一群武装匪徒的车队，后来遇到了一场巨大的"
-"沙尘暴，他们不得不撤退。\n"
+"你读到一条信息，说一次小冲突把平根的侦察员引向了遥远的北边，最后到了一座名叫清水镇的小镇附近。那些侦察员一路追击一群武装匪徒的车队，后来遇到了一场巨大的沙尘暴，他们不得不撤退。\n"
 "\n"
 "虽然线索不多，但总算是个开始。你们俩迅速吃完饭，准备去东边。"
 
@@ -90204,7 +90185,7 @@ msgstr "对。"
 msgid ""
 "Unlocks Finn's Fletching Factorium in the res://Assets/Icons/Shop_64.png "
 "Shop (Fletching)"
-msgstr "在res://Assets/Icons/Shop_64.png商店（弓匠）解锁芬恩的弓匠工坊"
+msgstr "在res://Assets/Icons/Shop_64.png商店（弓匠）解锁芬恩弓匠工坊"
 
 #. TRANSLATORS: Live game text from official EA build 26724394 (BBCode stripped)
 #: Data/Packages/MelvorBase.json
