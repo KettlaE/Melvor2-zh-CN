@@ -9118,7 +9118,7 @@ msgstr "野兽盔甲"
 #. TRANSLATORS: RecipeCategory.DisplayName
 #: Data/Packages/MelvorBase.json
 msgid "Beast Crafts"
-msgstr "野兽造物"
+msgstr "野兽制品"
 
 #. TRANSLATORS: RecipeCategory.DisplayName
 #: Data/Packages/MelvorBase.json
@@ -90851,3 +90851,499 @@ msgstr "新手任务"
 #: Scenes/Bank/bank_inventory_component_view.tscn
 msgid "Sorting Type: Default."
 msgstr "排序方式：默认。"
+
+#. live string from current game DLL (official locale extract is older)
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid "Fighting against Slayer Tasks using [color=#FFD16D]{StyleName}[/color] Combat Style"
+msgstr "使用[color=#FFD16D]{StyleName}[/color]战斗风格与屠杀者任务目标战斗"
+
+#. live string fallback (stripped BBCode)
+#: Components/SlayerTasks/Conditions/FightingSlayerTaskCondition.cs.uid
+msgid "Fighting against Slayer Tasks using {StyleName} Combat Style"
+msgstr "使用{StyleName}战斗风格与屠杀者任务目标战斗"
+
+#. live string from current game DLL (0.11.8 updated prefix)
+#: Components/ItemEquipping/SetBonusModifiersContainer.cs.uid
+msgid "Equip {0:N0} Set Item required for:"
+msgid_plural "Equip {0:N0} Set Items required for:"
+msgstr[0] "装备{0:N0}件套装物品可激活："
+msgstr[1] "装备{0:N0}件套装物品可激活："
+
+#. live string from current game DLL (0.11.8 dynamic keybind placeholder)
+#: Tooltips/item_info_tooltip.tscn
+msgid "[color=#FFD16D]Hold {0}[/color] to show [img height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]Item Stats[/b]"
+msgstr "按住 [color=#FFD16D]{0}[/color] 可显示 [img height=1.25em]res://Assets/Icons/StatsIcon_28.png[/img] [b]物品属性[/b]"
+
+#. live string from current game DLL (0.11.8 dynamic keybind placeholder)
+#: Components/Equipment/item_stats_panel.tscn
+msgid "(Cycle Loadouts with [color=#FFD16D]{0}[/color])"
+msgstr "（按 [color=#FFD16D]{0}[/color] 循环配装）"
+
+#. live string from current game DLL
+#: Entities/Hunting
+msgid "Trap is not compatible with this animal."
+msgstr "此陷阱不适用于该动物。"
+
+#. live string from current game DLL
+msgid "[color=red]Error: Invalid Format[/color]"
+msgstr "[color=red]错误：格式无效[/color]"
+
+#. live string from current game DLL
+msgid "Error: Invalid Format"
+msgstr "错误：格式无效"
+
+#. live string from current game DLL (macOS bank shortcut)
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]Select all Items in Tab[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + A[/color]\n"
+"[color=#E9DFC1]选择面板中的所有物品[/color]"
+
+#. live string from current game DLL (macOS bank shortcut)
+#: Entities/Bank/bank_active_view.tscn
+msgid ""
+"[color=#FFD16D]Cmd + Left Click[/color]\n"
+"[color=#E9DFC1]Select additional Item[/color]"
+msgstr ""
+"[color=#FFD16D]Cmd + 鼠标左键[/color]\n"
+"[color=#E9DFC1]追加选择物品[/color]"
+
+
+# === v0.11.9-alpha 新增与变更补全 ===
+
+msgid "{Value:+0.##%;-#.##%} Instant Cut chance for Trees & Bushes in {LocalContext.Component.Entity.DisplayName}"
+msgstr "{Value:+0.##%;-#.##%} {LocalContext.Component.Entity.DisplayName}直接砍倒树木和灌木几率"
+
+msgid "{Value:+0.00%;-#.##%} \"Full Cut\" item chance in {LocalContext.Component.Entity.DisplayName}"
+msgstr "{Value:+0.00%;-#.##%}{LocalContext.Component.Entity.DisplayName}的「完整砍伐」物品几率"
+
+msgid "{Value:+0;-#} base \"Full Cut\" item quantity gained from {LocalContext.Recipe.DisplayName} in {LocalContext.Component.Entity.DisplayName}"
+msgstr "{LocalContext.Component.Entity.DisplayName}时，{Value:+0;-#} 从{LocalContext.Recipe.DisplayName}获得的「完整砍伐」物品基础数量"
+
+msgid "Overgrowth grants +1 On Hit & Full Cut quantity. One stack is consumed per Full Cut. "
+msgstr "过度生长效果使每次命中和完整砍伐的产出数量+1。每完成一次完整砍伐，消耗1层效果。"
+
+msgid "Full Cut Rewards"
+msgstr "完整砍伐奖励"
+
+msgid "1 stack removed per Full Cut."
+msgstr "每次完整砍伐移除1层。"
+
+msgid "Instant Cuts triggered on Trees/Bushes"
+msgstr "对树木/灌木触发直接砍倒"
+
+msgid "Trigger Instant Cut on {0:F0} / {1:F0} Trees/Bushes in {2.Entity.DisplayName}"
+msgstr "在{2.Entity.DisplayName}中对{0:F0} / {1:F0}棵树木/灌木触发直接砍倒"
+
+msgid "Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Trees/Bushes"
+msgstr "对[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵树木/灌木触发直接砍倒"
+
+msgid "Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Trees/Bushes in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr "在[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]中对[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵树木/灌木触发直接砍倒"
+
+msgid "Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]"
+msgstr "对[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵[img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]触发直接砍倒"
+
+msgid "Trigger Instant Cut on [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] [img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b] in [img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]"
+msgstr "在[img height=1.25em]{EntityIcon}[/img] [b]{EntityName}[/b]中对[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]棵[img height=1.25em]{TreeIcon}[/img] [b]{TreeName}[/b]触发直接砍倒"
+
+msgid "Tree Max HP (%)"
+msgstr "树木最大生命值（%）"
+
+msgid "Tree Max HP (Flat)"
+msgstr "树木最大生命值（固定）"
+
+msgid "Adjustment to the Tree's Max HP"
+msgstr "调整树木的最大生命值"
+
+msgctxt "PluralName"
+msgid "Rancher's Chest Key Half (a)"
+msgid_plural "Rancher's Chest Key Half (a)"
+msgstr[0] "半把牧场主宝箱钥匙（a）"
+msgstr[1] "半把牧场主宝箱钥匙（a）"
+
+msgctxt "PluralName"
+msgid "Rancher's Chest Key Half (b)"
+msgid_plural "Rancher's Chest Key Half (b)"
+msgstr[0] "半把牧场主宝箱钥匙（b）"
+msgstr[1] "半把牧场主宝箱钥匙（b）"
+
+msgctxt "PluralName"
+msgid "Rancher's Chest Key"
+msgid_plural "Rancher's Chest Key"
+msgstr[0] "牧场主宝箱钥匙"
+msgstr[1] "牧场主宝箱钥匙"
+
+msgctxt "PluralName"
+msgid "Rancher's Belt"
+msgid_plural "Rancher's Belt"
+msgstr[0] "牧场主腰带"
+msgstr[1] "牧场主腰带"
+
+msgctxt "PluralName"
+msgid "Runecrafter's Tiara"
+msgid_plural "Runecrafter's Tiara"
+msgstr[0] "符文匠的冠冕"
+msgstr[1] "符文匠的冠冕"
+
+msgctxt "PluralName"
+msgid "Fletcher's Vambrace"
+msgid_plural "Fletcher's Vambrace"
+msgstr[0] "弓匠臂甲"
+msgstr[1] "弓匠臂甲"
+
+msgctxt "PluralName"
+msgid "Woodcutter's Gloves"
+msgid_plural "Woodcutter's Gloves"
+msgstr[0] "伐木工手套"
+msgstr[1] "伐木工手套"
+
+msgctxt "PluralName"
+msgid "Miner's Helmet"
+msgid_plural "Miner's Helmet"
+msgstr[0] "矿工头盔"
+msgstr[1] "矿工头盔"
+
+msgctxt "PluralName"
+msgid "Will o' Wisp Lantern"
+msgid_plural "Will o' Wisp Lantern"
+msgstr[0] "鬼火提灯"
+msgstr[1] "鬼火提灯"
+
+msgctxt "PluralName"
+msgid "Miner's Boots"
+msgid_plural "Miner's Boots"
+msgstr[0] "矿工靴"
+msgstr[1] "矿工靴"
+
+msgctxt "PluralName"
+msgid "Beastcrafter's Knife"
+msgid_plural "Beastcrafter's Knife"
+msgstr[0] "兽匠小刀"
+msgstr[1] "兽匠小刀"
+
+msgctxt "PluralName"
+msgid "Graverobber's Satchel"
+msgid_plural "Graverobber's Satchel"
+msgstr[0] "盗墓者装备袋"
+msgstr[1] "盗墓者装备袋"
+
+msgid "Rancher's Chest Key Half (a)"
+msgstr "半把牧场主宝箱钥匙（a）"
+
+msgid "Rancher's Chest Key Half (b)"
+msgstr "半把牧场主宝箱钥匙（b）"
+
+msgid "Rancher's Chest Key"
+msgstr "牧场主宝箱钥匙"
+
+msgid "Rancher's Belt"
+msgstr "牧场主腰带"
+
+msgid "Runecrafter's Tiara"
+msgstr "符文匠的冠冕"
+
+msgid "Fletcher's Vambrace"
+msgstr "弓匠臂甲"
+
+msgid "Woodcutter's Gloves"
+msgstr "伐木工手套"
+
+msgid "Miner's Helmet"
+msgstr "矿工头盔"
+
+msgid "Will o' Wisp Lantern"
+msgstr "鬼火提灯"
+
+msgid "Miner's Boots"
+msgstr "矿工靴"
+
+msgid "Beastcrafter's Knife"
+msgstr "兽匠小刀"
+
+msgid "Graverobber's Satchel"
+msgstr "盗墓者装备袋"
+
+msgid "Will o' Wisp"
+msgstr "鬼火"
+
+msgid "Farmer's Market"
+msgstr "农贸集市"
+
+msgid "Locked Rancher's Chest"
+msgstr "上锁的牧场主宝箱"
+
+msgid "[b]Farmer's Market[/b]: Attracts angry Bees."
+msgstr "[b]农贸集市[/b]：引来愤怒的蜜蜂。"
+
+msgid "[b]Farmer's Market[/b]: Switch nearby fertiliser bags with your very own concoction."
+msgstr "[b]农贸集市[/b]：把附近袋子里的肥料换成你亲手调制的配方。"
+
+msgid "Spend one in the Shop for a one-time Bank Slots upgrade. Extras can be sold for GP."
+msgstr "在商店消耗 1 个即可永久升级仓库栏位（仅限一次）。多余的可出售换取金币。"
+
+msgid "[Player Name], Gloob, and [Companion Name] set off into the Misty Thicket on the night of the full moon. Gloob brings you through the woods quickly, and it's tough to keep up with his speed. You and [Companion Name] find yourselves huffing and puffing just outside of the Ringleader's Fortress. In the moonlight, you all see a train of wagons and hobgolbins heading to the north along an old dirt road, but quickly lose track of it as they slip into the dense thicket.\n\nWith them gone, the three of you use the gear you prepared and scale the walls, landing quietly on the other side. Gloob brings you to several spots throughout the relatively open grounds. A small, ramshackle prison, with several ents patrolling just outside. You pass by a handful of sleeping areas for the fort's living guards, until you reach a large wooden hut Gloob says is the Ringleader's home. Finally, he leads you to a stockpile of various bits that a Golbin would find valuable, taken as tribute or looted from nearby towns. Hides, half-rotten food, weapons and armor, gold, and most notably, dozens upon dozens of caskets of flammable oil and booze.\n\nYou and [Companion Name] wait for Gloob to lead you into an ambush, but the trap never comes. True to his word, once he finishes with the important parts of the fortress, the three of you scale back over the wall and head back to Azamire. When you return, you immediately begin talks with Jass about launching an assault on the fortress with what you've learned, and set plans into motion to get the town ready. Clearing a path to bring wagons to the fort, and securing an exit route for prisoners will be essential before launching an attack. Plus, it gives Jass more time to get her people ready, too."
+msgstr "满月那晚，[Player Name]、格鲁布和[Companion Name]一起进入迷雾丛林。格鲁布走得很快，你们很难跟上。到了幕后头目的堡垒外面，你和[Companion Name]气喘吁吁。在月光下，你们看到一队马车和大哥布林沿着一条老土路向北走，但它们很快就钻进茂密的丛林，没了踪影。\n\n他们走后，你们三人用事先准备好的装备翻过围墙，悄悄来到墙的另一侧。格鲁布带你们在相对开阔的地方转了几圈。这里有一个破烂的小牢房，外面有几个恩特树人巡逻。你们经过几个守卫休息区，到了一间大木屋。格鲁布说，那是幕后头目的住处。最后，他带你们来到堆战利品的地方。这些东西是哥布林的宝贝，有的是贡品，有的是从附近城镇抢来的。这里堆满了兽皮、半腐烂的食物、武器盔甲、黄金，最引人注意的是许多桶易燃的油和酒。\n\n你和[Companion Name]等格鲁布把你们引入伏击，但陷阱始终没有出现。他没有说谎。勘察完堡垒的重要区域，你们三人翻出围墙，返回阿扎米尔。回来之后，你立马和杰丝讨论利用已经掌握的信息，突袭堡垒。你开始制定计划，让小镇做好准备。在突袭之前，要先清理出一条能让马车到达堡垒的道路，为牢房里的人找好撤离路线。此外，这也让杰丝有更多的时间调动人手。"
+
+msgid "Gloob gives you the rundown on an idea he's tried before. With a bit of effort, careful chiselling, and sulfur, fire runes could be made into shaped bombs that could carefully carve a path through the rockslide. Not only that, he's actually already prepped some runes they traded for, but needs help with the chiselling and then... putting a bit more volatile fire energy into them."
+msgstr "格鲁布给你解释他之前试过的一个办法。这需要花点功夫。先仔细凿，加上硫磺，把火符文变成炸弹，在落石的地方开出一条路。不仅如此，他甚至准备了之前交易换来的符文，但还需要有人来凿，然后……往里面注入更多不稳定的火能量。"
+
+msgid "This Pet was found before the game tracked statistics on when it was located."
+msgstr "该宠物是在游戏开始记录获取统计之前获得的。"
+
+msgid "Found at Level {0:N0} ({1:N0} XP)"
+msgstr "在 {0:N0} 级获得（{1:N0} 经验）"
+
+msgid "Time Spent Training Skill: {0:time:d s auto}"
+msgstr "技能训练时长：{0:time:d s auto}"
+
+msgid "Character Age: {0:time:d s auto}"
+msgstr "角色创建时长：{0:time:d s auto}"
+
+msgid "Show Drop Chances as Fractions"
+msgstr "以分数显示掉落几率"
+
+msgid "Shows item drop chances as 1 / N instead of a percentage."
+msgstr "以 1 / N 的分数形式而非百分比显示物品掉落几率。"
+
+msgid "Open Shop to Current Skill"
+msgstr "打开商店时跳转至当前技能"
+
+msgid "Clicking the Shop button automatically opens the Shop category for the Skill you are currently viewing."
+msgstr "点击商店按钮时，自动打开当前查看技能对应的商店分类。"
+
+msgid "Hold to Sell All but 1"
+msgstr "长按出售全部（留 1 份）"
+
+msgid "Sell All but 1"
+msgstr "出售全部（留 1 份）"
+
+msgid "Hold to Sell All"
+msgstr "长按出售全部"
+
+msgid "Sell All"
+msgstr "出售全部"
+
+msgid "No drops"
+msgstr "无掉落"
+
+msgid "Adjustment to the output quantity"
+msgstr "调整产出数量"
+
+msgid "Tab {0}"
+msgstr "标签页 {0}"
+
+msgid "[img height=1.25em]{0}[/img] {1}: [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img] per day\n"
+msgstr "[img height=1.25em]{0}[/img] {1}：每日 [color=#FFD16D]{2:N0}[/color] [img height=1.25em]{3}[/img]\n"
+
+msgid "No automation costs are being consumed"
+msgstr "当前未消耗任何自动化维护费用"
+
+msgid "Currency (1 / {0:#,0.##})"
+msgstr "货币（1 / {0:#,0.##}）"
+
+msgid "Common (1 / {0:#,0.##})"
+msgstr "普通（1 / {0:#,0.##}）"
+
+msgid "Rare (1 / {0:#,0.##})"
+msgstr "稀有（1 / {0:#,0.##}）"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "less than {0}"
+msgstr "少于 {0}"
+
+msgid "Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] {ConstellationName} Major Nodes[/b] in [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr "在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解锁[b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] 个{ConstellationName}主要节点[/b]"
+
+msgid "Unlock [b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] {ConstellationName} Minor Nodes[/b] in [img height=1.25em]{EntityIcon}[/img] {EntityName}"
+msgstr "在[img height=1.25em]{EntityIcon}[/img] {EntityName}中解锁[b][color=#{ProgressColor}]{Current:N0} / {NodeCount:N0}[/color] 个{ConstellationName}次要节点[/b]"
+
+msgid "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] events while studying {ConstellationName} in Astrology"
+msgstr "在星象学研习{ConstellationName}时观测[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次事件"
+
+msgid "Study {ConstellationName} [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] times in Astrology"
+msgstr "在星象学中研习{ConstellationName}[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次"
+
+msgid "Activate [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName} in Astrology"
+msgstr "在星象学中激活[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次{EventName}"
+
+msgid "Finish [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName} in Astrology"
+msgstr "在星象学中完成[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次{EventName}"
+
+msgid "Observe [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName} in Astrology"
+msgstr "在星象学中观测[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次{EventName}"
+
+msgid "Skip [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] {EventName} in Astrology"
+msgstr "在星象学中跳过[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]次{EventName}"
+
+msgid "Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Major Nodes in Astrology"
+msgstr "在星象学中解锁[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]个主要节点"
+
+msgid "Unlock [b][color=#{2}]{0:F0} / {1:F0}[/color][/b] Minor Nodes in Astrology"
+msgstr "在星象学中解锁[b][color=#{2}]{0:F0} / {1:F0}[/color][/b]个次要节点"
+
+msgid "Complete [b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b] Slayer Tasks from [b]{MasterName}[/b]"
+msgstr "完成[b]{MasterName}[/b]的[b][color=#{ProgressColor}]{Current:N0} / {Max:N0}[/color][/b]个屠杀者任务"
+
+msgid "(Required) I have read and agree to the terms of the"
+msgstr "（必选）我已阅读并同意以下条款："
+
+msgid "Privacy Policy"
+msgstr "隐私政策"
+
+msgid "(Optional) Email me news, updates and offers from Games by Malcs and Jagex about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr "（可选）向我发送来自 Games by Malcs 与 Jagex 关于《梅尔沃放置 2》及其他游戏的新闻、更新和优惠邮件。"
+
+msgid "Change Password"
+msgstr "修改密码"
+
+msgid "Changing. Please wait..."
+msgstr "正在修改，请稍候……"
+
+msgid "Passwords do not match"
+msgstr "两次输入的密码不一致"
+
+msgid "Enter a new password"
+msgstr "请输入新密码"
+
+msgid "Cloud is currently unavailable"
+msgstr "云服务当前不可用"
+
+msgid "You must accept the privacy policy."
+msgstr "你必须接受隐私政策。"
+
+msgid "No email set"
+msgstr "未设置邮箱"
+
+msgid "Invalid email entered"
+msgstr "输入的邮箱格式无效"
+
+msgid "Update Email"
+msgstr "更新邮箱"
+
+msgid "Updating. Please wait..."
+msgstr "正在更新，请稍候……"
+
+msgid "Add Email"
+msgstr "添加邮箱"
+
+msgid "Adding Email. Please wait..."
+msgstr "正在添加邮箱，请稍候……"
+
+msgid "Subscribe"
+msgstr "订阅"
+
+msgid "Subscribing. Please wait..."
+msgstr "正在订阅，请稍候……"
+
+msgid "Emails will be sent to [color=gold]{0}[/color]"
+msgstr "邮件将发送至 [color=gold]{0}[/color]"
+
+msgid "Current Password..."
+msgstr "当前密码……"
+
+msgid "New Password..."
+msgstr "新密码……"
+
+msgid "Email"
+msgstr "邮箱"
+
+msgid "Current:"
+msgstr "当前："
+
+msgid "New Email..."
+msgstr "新邮箱……"
+
+msgid "Marketing"
+msgstr "资讯订阅"
+
+msgid "Subscribe to Newsletter"
+msgstr "订阅官方通讯"
+
+msgid "Email me news, updates and offers from Games by Malcs and Jagex about Melvor Idle 2: A RuneScape Adventure and their other games."
+msgstr "向我发送来自 Games by Malcs 与 Jagex 关于《梅尔沃放置 2》及其他游戏的新闻、更新和优惠邮件。"
+
+msgid "Username: "
+msgstr "用户名："
+
+msgid "Your cloud account currently does not have an email attached. In the event that you forget your password or username it will not be able to be recovered."
+msgstr "你的云账号当前尚未绑定邮箱。如果忘记密码或用户名，将无法找回账号。"
+
+msgid "Attach an email now?"
+msgstr "现在绑定邮箱吗？"
+
+msgid "Also subscribe to our newsletter"
+msgstr "同时订阅我们的官方通讯"
+
+msgid "Skip Step"
+msgstr "跳过此步"
+
+msgid "A recovery email can be added from the settings at any time."
+msgstr "你可以随时在设置中添加找回邮箱。"
+
+msgid "Add Recovery Email"
+msgstr "添加找回邮箱"
+
+msgid "[b](Optional)[/b]"
+msgstr "[b]（可选）[/b]"
+
+msgid "Email me news, updates and offers from Games by Malcs and Jagex about Melvor Idle 2: A RuneScape Adventure and their other games, as per the Privacy Policy."
+msgstr "依据隐私政策，向我发送来自 Games by Malcs 与 Jagex 关于《梅尔沃放置 2》及其他游戏的新闻、更新和优惠邮件。"
+
+msgid "View Privacy Policy"
+msgstr "查看隐私政策"
+
+msgid "You can unsubscribe at any time from the in-game settings or from the unsubscribe link inside emails you receive."
+msgstr "你可以随时在游戏设置中，或通过收到的邮件内的退订链接取消订阅。"
+
+msgid "No Thanks"
+msgstr "不了，谢谢"
+
+msgid "This is a one-time popup."
+msgstr "此弹窗仅显示一次。"
+
+msgid "Subscribe to our Newsletter?"
+msgstr "订阅我们的官方通讯吗？"
+
+msgid "Founder I"
+msgstr "创始人 I"
+
+msgid "Subscribed to Patreon as a Supporter before Steam Early Access"
+msgstr "在 Steam 抢先体验前曾作为支持者订阅 Patreon"
+
+msgid "Founder II"
+msgstr "创始人 II"
+
+msgid "Subscribed to Patreon as an Elite Supporter before Steam Early Access"
+msgstr "在 Steam 抢先体验前曾作为精英支持者订阅 Patreon"
+
+msgid "Supporter"
+msgstr "支持者"
+
+msgid "Currently subscribed to Patreon as a Supporter"
+msgstr "当前正在 Patreon 订阅支持者方案"
+
+msgid "Elite Supporter"
+msgstr "精英支持者"
+
+msgid "Currently subscribed to Patreon as an Elite Supporter"
+msgstr "当前正在 Patreon 订阅精英支持者方案"
+
+msgid "Failed to unlink from {0}"
+msgstr "解除与 {0} 的绑定失败"
+
+msgid "Failed to link current account to {0}"
+msgstr "将当前账号绑定到 {0} 失败"
+
+msgid "Save file size has exceeded cloud maximum."
+msgstr "存档文件大小已超过云端上限。"
+
+msgid "Cloud saving is unavailable."
+msgstr "云存档功能不可用。"
+
+msgid "A newer version of the save has been written by another device."
+msgstr "另一台设备已写入更新版本的存档。"

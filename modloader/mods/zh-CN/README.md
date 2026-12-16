@@ -6,14 +6,14 @@
 
 > ⚠️ 本翻译为**非官方**玩家作品，与 Games By Malcs 无关。游戏文字版权属于原开发者，请勿用于商业用途。
 
-- 适用游戏版本：Melvor Idle 2 `v0.11.8-alpha`（Windows）
-- 需要：Melvor Mod Loader **0.2.0 或更新**（按 0.3.0 的公开说明与 API 制作）
+- 适用游戏版本：Melvor Idle 2 `v0.11.9-alpha`（Windows）
+- 需要：Melvor Mod Loader **0.3.2 或更新**（`v0.11.9-alpha` 升级至 Godot 4.8，旧版 0.3.0 会启动闪退）
 - 翻译条目：14208 条（沿用我们现有的简体译文与用词约定）
 - 本包**不会修改** `Melvor2.exe` 或存档
 
 解压覆盖层汉化（`override.cfg` + `mod\`）仍是独立的安装方式，并未被本包取代。两者都要用 Godot 的 `override.cfg`，**不能同时使用**。要用本包和其它 Mod Loader 模组一起玩，请先改用 Loader 的 `override.cfg`，再安装本包。
 
-压缩包解压根目录附带 `icudt_godot.dat`。该文件来自官方 Godot 4.7.2-stable 源码中的 `thirdparty/icu4c/icudt_godot.dat`（https://github.com/godotengine/godot/blob/4.7.2-stable/thirdparty/icu4c/icudt_godot.dat），采用 Unicode License。把它放到 `Melvor2.exe` 旁边后，中文长文本可以正常换行；缺少此文件时，Godot 只会在空格处分行，中文会被截断。这不是译文改动。
+压缩包解压根目录附带 `icudt_godot.dat`。该文件来自官方 Godot 4.8-stable 源码中的 `thirdparty/icu4c/icudt_godot.dat`（https://github.com/godotengine/godot/blob/4.8-stable/thirdparty/icu4c/icudt_godot.dat），采用 Unicode License。把它放到 `Melvor2.exe` 旁边后，中文长文本可以正常换行；缺少此文件时，Godot 只会在空格处分行，中文会被截断。这不是译文改动。
 
 Mod Loader 的接入方式参考了 [CyPh3R 的 Localization Pack（Mod Loader 版）](https://github.com/Mr-CyPh3R/Melvor-Idle-2-Localization-Pack) 与 [falorfrozen 的 Melvor Mod Loader](https://github.com/falorfrozen-cmd/MelvorModLoader)。覆盖层本身仍参考了 [bmlee9527 / YukoCat 的繁体中文社区包](https://github.com/bmlee9527/melvor-idle-2-zh-tw) 公开的松散 `.po` + 运行时脚本路径。本包的译文是我们自己的简体中文，不是把上述任一包转换过来的。
 
@@ -21,7 +21,7 @@ Mod Loader 的接入方式参考了 [CyPh3R 的 Localization Pack（Mod Loader �
 
 1. **完全退出游戏**（任务栏里也不要留着）。
 2. **若你现在用的是解压覆盖层汉化**（游戏目录里已有覆盖层的 `override.cfg`、`mod` 文件夹和 `icudt_godot.dat`）：先删除这些文件。这只是覆盖层本身，不会改动 `Melvor2.exe` 或存档。
-3. **先安装 Melvor Mod Loader 0.2.0 或更新版本**（建议 0.3.0）：把 Loader 的压缩包解压到 `Melvor2.exe` 旁边，使 Loader 自己的 `override.cfg` 和 `data_MelvorModLoader_windows_x86_64` 就位。
+3. **先安装 Melvor Mod Loader 0.3.2 或更新版本**（旧版 0.3.0 在 0.11.9 上会闪退）：把 Loader 的压缩包解压到 `Melvor2.exe` 旁边，使 Loader 自己的 `override.cfg` 和 `data_MelvorModLoader_windows_x86_64` 就位。
    - 下载：https://www.nexusmods.com/melvoridle2/mods/2
    - 说明：https://falorfrozen-cmd.github.io/MelvorModLoader/
    - 源码：https://github.com/falorfrozen-cmd/MelvorModLoader
@@ -67,7 +67,7 @@ Mod Loader 的接入方式参考了 [CyPh3R 的 Localization Pack（Mod Loader �
 
 | 文件 | 说明 |
 | --- | --- |
-| `icudt_godot.dat` | 官方 Godot 4.7.2-stable 的 ICU 断行数据，须放在 `Melvor2.exe` 旁边，不要只放到 `mods/zh-CN/` 里 |
+| `icudt_godot.dat` | 官方 Godot 4.8-stable 的 ICU 断行数据，须放在 `Melvor2.exe` 旁边，不要只放到 `mods/zh-CN/` 里 |
 | `mods/zh-CN/ZhCNLocalization.dll` | Melvor Mod Loader 入口（IMod），负责注册译文、恢复已保存的语言、启动运行时脚本 |
 | `mods/zh-CN/zh_CN.po` | 简体中文翻译文件（语系 `zh_CN`） |
 | `mods/zh-CN/zh_CN_patch.gd` | 运行时文字替换脚本 |

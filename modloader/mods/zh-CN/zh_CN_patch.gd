@@ -187,6 +187,7 @@ var _fresh := []      # 刚出现、还没检查过的 instance_id
 var _cold := []       # 轮流检查的 instance_id
 var _cold_pos := 0
 var _hot := {}        # 每帧检查的 instance_id
+var _agility_status_ids := {}  # 灵巧障碍 Status 节点的 instance_id（场景默认 text 非空，需始终读 parsed）
 var _sets := {}       # instance_id -> 被脚本改写的次数
 var _prayer_ids := {}          # 已知 BaseCostLabel 的 instance_id
 var _prayer_retry := {}        # instance_id -> 剩余重试帧数
@@ -302,10 +303,10 @@ func _restore_all() -> void:
 		if n == null or not is_instance_valid(n):
 			continue
 		var cur: String = n.text
-		if n is RichTextLabel and cur == "":
+		if n is RichTextLabel and (cur == "" or _agility_status_ids.has(id)):
 			cur = n.get_parsed_text()
 		var o: String = _orig[id]
-		if n is RichTextLabel and n.text == "":
+		if n is RichTextLabel and (n.text == "" or _agility_status_ids.has(id)):
 			n.clear()
 			n.append_text(o)
 		elif cur == _last.get(id, ""):
@@ -422,6 +423,7 @@ func _forget_node(id: int) -> void:
 	_orig.erase(id)
 	_ranch_ui.erase(id)
 	_hot.erase(id)
+	_agility_status_ids.erase(id)
 	_sets.erase(id)
 	_prayer_ids.erase(id)
 	_prayer_retry.erase(id)
@@ -573,7 +575,12 @@ func _check(id: int) -> bool:
 		_note_prayer_label(n, id)
 		return true
 	var built := false
-	if s == "":
+	if _agility_status_ids.has(id) or (n is RichTextLabel and String(n.name) == "Status" and AGILITY_OBSTACLE_STATUS.has(s.strip_edges())):
+		if not n.is_visible_in_tree():
+			return true
+		built = true
+		s = n.get_parsed_text()
+	elif s == "":
 		if not (n is RichTextLabel) or not n.is_visible_in_tree():
 			return true
 		built = true
@@ -589,6 +596,9 @@ func _check(id: int) -> bool:
 		_commit_text(n, id, s, agility, built)
 		# C# Bind / StatusChanged 会再次 Clear+AppendText 英文；命中障碍状态表后立刻进 _hot，
 		# 同帧（process_priority 在游戏之后）换回中文，不要等 _sets>=2。
+		# 同时记入 _agility_status_ids：场景默认 .text 为 "[b]Waiting[/b]" 非空，Godot 4 的
+		# clear()/append_text() 不清空 .text，后续必须始终读 get_parsed_text()。
+		_agility_status_ids[id] = true
 		_hot[id] = true
 		# append_text 后 get_parsed_text 可能仍滞后返回英文；若写入 _last，下帧 s == _last
 		# 会直接 return，状态永久停在英文。_last 用译文去标签后的中文纯文本。
